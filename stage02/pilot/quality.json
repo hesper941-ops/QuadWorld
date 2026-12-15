@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "pilot": true,
+  "audited_trajectories": 140,
+  "first_step_history_and_target_audit": true,
+  "raw_checksum_audit": true,
+  "known_unknown_generation_audit": true,
+  "by_kind": {
+    "torque_bias": {
+      "trajectories": 40,
+      "independent_events": 23,
+      "controls": 8708,
+      "covered_components": 40,
+      "overlap_physics_steps": 0,
+      "instability": 23,
+      "disturbed_stable": 17
+    },
+    "low_friction": {
+      "trajectories": 24,
+      "independent_events": 0,
+      "controls": 7200,
+      "covered_components": 24,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 24
+    },
+    "push": {
+      "trajectories": 40,
+      "independent_events": 19,
+      "controls": 8599,
+      "covered_components": 40,
+      "overlap_physics_steps": 0,
+      "instability": 19,
+      "disturbed_stable": 21
+    },
+    "normal": {
+      "trajectories": 24,
+      "independent_events": 0,
+      "controls": 7200,
+      "covered_components": 0,
+      "overlap_physics_steps": 0,
+      "normal": 24
+    },
+    "unknown_combination": {
+      "trajectories": 12,
+      "independent_events": 5,
+      "controls": 2857,
+      "covered_components": 24,
+      "overlap_physics_steps": 371,
+      "disturbed_stable": 7,
+      "instability": 5
+    }
+  },
+  "cleaning": {
+    "off_grid": 32,
+    "at_or_after_event": 215,
+    "short_history": 3360,
+    "discontinuous_history": 0,
+    "nonfinite_history": 0,
+    "unconfirmed_tail_anchor": 0,
+    "all_class_horizons_censored": 930,
+    "cross_episode_windows_constructed": 0,
+    "usable_anchors": 30167
+  },
+  "horizon_positive": [
+    470,
+    1175,
+    2350
+  ],
+  "horizon_negative": [
+    29697,
+    27597,
+    24097
+  ],
+  "horizon_unknown_at_usable_anchors": [
+    0,
+    1395,
+    3720
+  ],
+  "state_targets": [
+    29912,
+    27812,
+    24312
+  ],
+  "rule_edge_checks": [
+    "short_separate_excursions",
+    "immediate_trunk_contact",
+    "inclusive_horizon",
+    "exclude_at_event_onset",
+    "normal_timeout_censoring",
+    "unconfirmed_tail_censoring"
+  ],
+  "simulator_compatibility": {
+    "stage01_bitwise_replays": [
+      "53_normal",
+      "53_pushDown1400"
+    ],
+    "reset_reference": "p00001-r0",
+    "verified_reset_conditions": 4
+  },
+  "elapsed_s": 18.560828700006823
+}

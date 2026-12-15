@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "split_sha256": "3d4042286697e4144ad35c7286f059130a0efc7d8e5ad9850c670ff6a7521e8e",
+  "targets_sha256": "8e887668aad6f1f9189e01774587d1c1da2b6518e4bbe97aaa283450f738a827",
+  "normalization_sha256": "071fce1ad5fa9e7e1557f6236ca11df60e328d37b90c92d44d58cb188dcbcc35",
+  "group_overlap_count": 0,
+  "quarantine_overlap_count": 0,
+  "train_normalization_episodes": 3150,
+  "split_checks": [
+    {
+      "split": "train",
+      "trajectories": 3150,
+      "control_updates": 798176,
+      "usable_anchors": 698499,
+      "negative_02": 689229,
+      "negative_05": 641979,
+      "negative_10": 563229,
+      "events": 927,
+      "positive_02": 9270,
+      "positive_05": 23175,
+      "positive_10": 46350,
+      "event_with_full_warning_history": 927,
+      "sampled_causal_input_checks": 6
+    },
+    {
+      "split": "validation",
+      "trajectories": 675,
+      "control_updates": 170773,
+      "usable_anchors": 149429,
+      "negative_02": 147439,
+      "negative_05": 137314,
+      "negative_10": 120439,
+      "events": 199,
+      "positive_02": 1990,
+      "positive_05": 4975,
+      "positive_10": 9950,
+      "event_with_full_warning_history": 199,
+      "sampled_causal_input_checks": 6
+    },
+    {
+      "split": "test",
+      "trajectories": 675,
+      "control_updates": 170982,
+      "usable_anchors": 149598,
+      "negative_02": 147608,
+      "negative_05": 137483,
+      "negative_10": 120608,
+      "events": 199,
+      "positive_02": 1990,
+      "positive_05": 4975,
+      "positive_10": 9950,
+      "event_with_full_warning_history": 199,
+      "sampled_causal_input_checks": 6
+    },
+    {
+      "split": "unknown",
+      "trajectories": 500,
+      "events": 298,
+      "control_updates": 101482,
+      "usable_anchors": 87489,
+      "positive_02": 2980,
+      "negative_02": 84509,
+      "positive_05": 7450,
+      "negative_05": 77009,
+      "positive_10": 14900,
+      "negative_10": 64509,
+      "event_with_full_warning_history": 298,
+      "sampled_causal_input_checks": 6
+    }
+  ],
+  "elapsed_s": 47.69599149998976
+}

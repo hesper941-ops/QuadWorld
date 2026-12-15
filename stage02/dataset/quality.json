@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "pilot": false,
+  "audited_trajectories": 5000,
+  "audit_threads": 4,
+  "first_step_history_and_target_audit": true,
+  "raw_checksum_audit": true,
+  "known_unknown_generation_audit": true,
+  "by_kind": {
+    "unknown_combination": {
+      "trajectories": 500,
+      "independent_events": 298,
+      "controls": 101482,
+      "covered_components": 1000,
+      "overlap_physics_steps": 12658,
+      "disturbed_stable": 202,
+      "instability": 298
+    },
+    "normal": {
+      "trajectories": 1000,
+      "independent_events": 0,
+      "controls": 300000,
+      "covered_components": 0,
+      "overlap_physics_steps": 0,
+      "normal": 1000
+    },
+    "low_friction": {
+      "trajectories": 1000,
+      "independent_events": 0,
+      "controls": 300000,
+      "covered_components": 1000,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 1000
+    },
+    "torque_bias": {
+      "trajectories": 1250,
+      "independent_events": 692,
+      "controls": 278890,
+      "covered_components": 1250,
+      "overlap_physics_steps": 0,
+      "instability": 692,
+      "disturbed_stable": 558
+    },
+    "push": {
+      "trajectories": 1250,
+      "independent_events": 633,
+      "controls": 261041,
+      "covered_components": 1250,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 617,
+      "instability": 633
+    }
+  },
+  "cleaning": {
+    "off_grid": 1231,
+    "at_or_after_event": 6397,
+    "short_history": 120000,
+    "discontinuous_history": 0,
+    "nonfinite_history": 0,
+    "unconfirmed_tail_anchor": 0,
+    "censored_negative_gaps": 0,
+    "all_class_horizons_censored": 33770,
+    "cross_episode_windows_constructed": 0,
+    "usable_anchors": 1085015
+  },
+  "measured_coverage": {
+    "distinct_initial_poses": 5000,
+    "distinct_commands": 5000,
+    "min_command": [
+      0.3500970216539767,
+      -0.07999530373612808,
+      -0.6999025870537512
+    ],
+    "max_command": [
+      0.8999517670512223,
+      0.07997409828895523,
+      0.44920419541629664
+    ],
+    "positive_yaw_commands": 1566,
+    "negative_yaw_commands": 2466,
+    "disturbance_start_range_s": [
+      1.5,
+      3.24
+    ],
+    "disturbance_duration_range_s": [
+      0.12,
+      3.0
+    ],
+    "push_force_magnitude_range_n": [
+      85.23462934016301,
+      1199.823431462803
+    ],
+    "push_direction_counts": {
+      "unknown_combination_horizontal": 201,
+      "push_horizontal": 847,
+      "unknown_combination_downward": 299,
+      "push_downward": 403
+    },
+    "friction_range": [
+      0.010002750320997613,
+      0.14970716482588042
+    ],
+    "signed_bias_range_nm": [
+      -23.917710158011346,
+      23.758410201945775
+    ]
+  },
+  "horizon_positive": [
+    16230,
+    40575,
+    81150
+  ],
+  "horizon_negative": [
+    1068785,
+    993785,
+    868785
+  ],
+  "horizon_unknown_at_usable_anchors": [
+    0,
+    50655,
+    135080
+  ],
+  "state_targets": [
+    1075182,
+    1000182,
+    875182
+  ],
+  "rule_edge_checks": [
+    "short_separate_excursions",
+    "immediate_trunk_contact",
+    "inclusive_horizon",
+    "exclude_at_event_onset",
+    "normal_timeout_censoring",
+    "unconfirmed_tail_censoring",
+    "nonfinite_history_excluded",
+    "control_gap_history_excluded",
+    "negative_horizon_censored_at_gap"
+  ],
+  "simulator_compatibility": {
+    "stage01_exact_array_replays": [
+      "53_normal",
+      "53_pushDown1400"
+    ],
+    "reset_reference": "a00117-r0",
+    "verified_reset_conditions": 4
+  },
+  "elapsed_s": 187.00315679999767
+}

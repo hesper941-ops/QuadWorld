@@ -1,0 +1,32 @@
+{
+  "tracks": 140,
+  "controls": 35307,
+  "physics_steps": 141173,
+  "counts": {
+    "normal": 24,
+    "push": 40,
+    "low_friction": 24,
+    "torque_bias": 40,
+    "unknown_combination": 12
+  },
+  "workers": 6,
+  "outcomes": {
+    "normal": 24,
+    "disturbed_stable": 74,
+    "instability": 42
+  },
+  "terminations": {
+    "normal_timeout": 98,
+    "physical_instability": 42
+  },
+  "causes": {
+    "trunk_contact": 4,
+    "attitude": 32,
+    "height": 6
+  },
+  "rejected_attempts": 0,
+  "last_session_wall_s": 47.80964139998832,
+  "controls_per_s": 738.4912115238878,
+  "raw_bytes": 67775926,
+  "sampled_per_worker_max_rss_bytes": 349962240
+}

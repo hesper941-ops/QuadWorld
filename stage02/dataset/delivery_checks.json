@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "formally_audited_trajectories": 5000,
+  "independent_event_records": 1623,
+  "controls": 1241413,
+  "matplotlib_version": "3.10.0",
+  "formal_splits": {
+    "unknown": 500,
+    "validation": 675,
+    "train": 3150,
+    "test": 675
+  },
+  "chart_files": 5,
+  "video_files": 6,
+  "replay_coverage": {
+    "normal": 1,
+    "push": 1,
+    "torque_bias": 2,
+    "low_friction": 1,
+    "unknown_combination": 1
+  },
+  "source_audit_preserved": true,
+  "sha256": {
+    "config.json": "ca84f6d99c31199631803430c1ab21160d051e8daf12402c639461867218c27f",
+    "summary.json": "ab3609f54301c894b6a603139a510492b43f9b2da2a628d3b6de704e909463cd",
+    "quality.json": "a122356de5adb438240ea4cc87a56cdeb9009ab20986bad81941dab5b6b7dc8c",
+    "split_checks.json": "55cda3a1d45fd4def5550d05cd9cc424c019de546a1141f1fbcff294c1ece03d",
+    "normalization.json": "071fce1ad5fa9e7e1557f6236ca11df60e328d37b90c92d44d58cb188dcbcc35",
+    "targets.npz": "8e887668aad6f1f9189e01774587d1c1da2b6518e4bbe97aaa283450f738a827",
+    "run.jsonl": "f2600e6a521fc704782c8d0e8e352eab57f2cccbb448754b188234e0cc0c7ef7",
+    "splits.csv": "3d4042286697e4144ad35c7286f059130a0efc7d8e5ad9850c670ff6a7521e8e",
+    "events.csv": "aa44031f7e895606f9c79a8d3f11fa6b17199977c5f9c991fd5d6e044cad45e6",
+    "coverage.csv": "f206c2b91a3674404ee4e346f7f1908000d8d007dbefbdfc971e4c4ed05d554d",
+    "session.jsonl": "5cf5ba0a7eb379721b292ccb8e1f5837dcb6901ed20208546e38b87a5cdb8614",
+    "rejected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "video_checks.json": "66ec6539fab7073632dc86148b987b648b3b374ffcf0afe3ce2151fb34a4dfae",
+    "replay_selection.json": "da08a7cde09643500218412837d0e266175f89183cc77581649fc45106ffdd07",
+    "eda/summary.json": "9c1e711adc87e431ef168afab18e1d1bdb92f0e66e80d66d48383a775259eb0d",
+    "eda/feature_correlation_255.csv": "2150e18cdd3d11fd19ca44ea6bc8b76023d6909f4d38837f5171edbac1966841",
+    "eda/feature_quantiles_255.csv": "f9a0c03fb72b0cdfde68bd15f58fada0069ad112cbf10ea6ab01cc356dbaf0f7",
+    "eda/01_trajectory_outcomes.png": "a74762bcb6c7ca42c7a75437472ef6fd1dfb2daaf722d81428eec3068d3d94f8",
+    "eda/02_horizon_masks.png": "7b85798a26f4ff038598d6819b3ac4c8e46de9477fba17af159f8510405e77f0",
+    "eda/03_typical_motion.png": "dee357a2ed5ff5a84ee0c00a27ef0df4b32145c18ca23a1ac2fa83de3e752fdd",
+    "eda/04_feature_distributions.png": "1dfac92e76f186ccd64567a0b7ce81c56b0eea021a804263fed0bf4473e1ff25",
+    "eda/05_feature_correlation.png": "f22f07b1e2e6af014f56d7a3b0bb3c1bc02b63cd116e03d014adb9082163ef8b",
+    "video/a00079-r0.mp4": "59ecfed90a82bad6d3880acf68c7ec77f074b932514133480858727f49e284f1",
+    "video/a02039-r0.mp4": "c670bcbf09252b2b6e079e6ff8cbc20a7177d1c5602c90ba631ad019086280a6",
+    "video/a03902-r0.mp4": "0478ad08fcb56cced1f7903c1f1287e018977f63e19c32a17586cd165b66f142",
+    "video/a02867-r0.mp4": "1fecf43a3dc2f575e5506636c81153e3c132905057db8fe9d52526eb996f33a8",
+    "video/a03440-r0.mp4": "4cf866cde9e4bc829790309f120803b97ee5b0883ec1dc995d244f2eda7167bb",
+    "video/a04626-r0.mp4": "e35fc2ce202f7d62713d28c967cbe63b8cc7d8009d787af4baad6701af0a3096"
+  }
+}

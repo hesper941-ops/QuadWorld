@@ -4,3 +4,9 @@
 *.json text eol=lf
 *.txt text eol=lf
 assets/**/LICENSE -text
+
+# 冻结统计与验收证据的校验值按原始字节计算
+stage02/dataset/** -text
+stage02/pilot/*.json -text
+stage02/pilot-initial/*.json -text
+stage01/sources/d5rl_access.json -text

@@ -1,0 +1,67 @@
+{
+  "sampled_training_windows": 24372,
+  "positive_1s": 1854,
+  "negative_1s": 22518,
+  "sampled_every": 25,
+  "RNG_seed": 382701,
+  "undefined_correlation_columns": [],
+  "largest_absolute_correlations": [
+    {
+      "left": "velocity_FL_hip_rad_s__mean",
+      "right": "position_FL_hip_rad__change_per_s",
+      "r": 0.9933000059213303
+    },
+    {
+      "left": "velocity_FR_hip_rad_s__mean",
+      "right": "position_FR_hip_rad__change_per_s",
+      "r": 0.9922604758105255
+    },
+    {
+      "left": "velocity_RL_hip_rad_s__mean",
+      "right": "position_RL_hip_rad__change_per_s",
+      "r": 0.9910040747913408
+    },
+    {
+      "left": "velocity_RR_hip_rad_s__mean",
+      "right": "position_RR_hip_rad__change_per_s",
+      "r": 0.9897832233363626
+    },
+    {
+      "left": "velocity_RR_thigh_rad_s__mean",
+      "right": "position_RR_thigh_rad__change_per_s",
+      "r": 0.9861439434588951
+    },
+    {
+      "left": "velocity_FR_thigh_rad_s__mean",
+      "right": "position_FR_thigh_rad__change_per_s",
+      "r": 0.9860236427047869
+    },
+    {
+      "left": "velocity_RL_thigh_rad_s__mean",
+      "right": "position_RL_thigh_rad__change_per_s",
+      "r": 0.9850495475372704
+    },
+    {
+      "left": "velocity_FL_thigh_rad_s__mean",
+      "right": "position_FL_thigh_rad__change_per_s",
+      "r": 0.9847882753075807
+    },
+    {
+      "left": "gravity_z__max",
+      "right": "gravity_z__std",
+      "r": 0.983997580032372
+    },
+    {
+      "left": "body_omega_x_rad_s__mean",
+      "right": "gravity_y__change_per_s",
+      "r": -0.9813015477644886
+    }
+  ],
+  "motion_trajectory_ids": [
+    "a00079-r0",
+    "a02039-r0",
+    "a03902-r0"
+  ],
+  "matplotlib_version": "3.10.0",
+  "chart_language": "zh"
+}

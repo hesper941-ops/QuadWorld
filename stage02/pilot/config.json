@@ -1,0 +1,343 @@
+{
+  "design": {
+    "stage01_config": "configs/stage01.json",
+    "counts": {
+      "normal": 1000,
+      "push": 1250,
+      "low_friction": 1000,
+      "torque_bias": 1250,
+      "unknown_combination": 500
+    },
+    "pilot_counts": {
+      "normal": 24,
+      "push": 40,
+      "low_friction": 24,
+      "torque_bias": 40,
+      "unknown_combination": 12
+    },
+    "seed_bases": {
+      "pilot_known": 20000000,
+      "pilot_unknown": 30000000,
+      "formal_known": 40000000,
+      "formal_unknown": 50000000
+    },
+    "split_seed": 21470,
+    "split_percent": [
+      70,
+      15,
+      15
+    ],
+    "reference_targets": {
+      "controls": 1000000,
+      "instability_trajectories": 1500
+    },
+    "command_vx_mps": [
+      0.35,
+      0.9
+    ],
+    "command_vy_mps": [
+      -0.08,
+      0.08
+    ],
+    "command_yaw_rad_s": [
+      -0.7,
+      0.45
+    ],
+    "start_ticks": [
+      75,
+      130
+    ],
+    "push_ticks": [
+      6,
+      10
+    ],
+    "push_lateral_n_bands": [
+      [
+        85,
+        145
+      ],
+      [
+        155,
+        235
+      ],
+      [
+        245,
+        320
+      ]
+    ],
+    "push_down_n_bands": [
+      [
+        360,
+        520
+      ],
+      [
+        530,
+        840
+      ],
+      [
+        850,
+        1200
+      ]
+    ],
+    "push_band_weights": [
+      0.25,
+      0.3,
+      0.45
+    ],
+    "push_down_fraction": 0.3,
+    "push_down_tilt_deg": [
+      0,
+      10
+    ],
+    "friction_mu": [
+      0.01,
+      0.15
+    ],
+    "friction_ticks": [
+      85,
+      150
+    ],
+    "bias_nm_bands": [
+      [
+        6,
+        11
+      ],
+      [
+        12,
+        18
+      ],
+      [
+        19,
+        24
+      ]
+    ],
+    "bias_band_weights": [
+      0.3,
+      0.26,
+      0.44
+    ],
+    "bias_ticks": [
+      65,
+      115
+    ],
+    "bias_leg_multiplier": [
+      0.85,
+      1.0
+    ],
+    "combination": {
+      "components": [
+        "low_friction",
+        "push"
+      ],
+      "push_delay_ticks": [
+        15,
+        35
+      ],
+      "horizontal_force_n": [
+        90,
+        280
+      ],
+      "push_down_fraction": 0.65
+    },
+    "max_replacements_per_slot": 8
+  },
+  "frozen": {
+    "episode_s": 6.0,
+    "joint_jitter_rad": 0.005,
+    "reference_start_s": 1.0,
+    "reference_height_m": 0.2533440999765213,
+    "history_frames": 25,
+    "horizons_s": [
+      0.2,
+      0.5,
+      1.0
+    ],
+    "boundary": {
+      "angle_deg": 45.0,
+      "height_fraction": 0.55,
+      "duration_s": 0.1
+    },
+    "groups": [
+      {
+        "seed": 53,
+        "command": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "start_s": 2.0
+      },
+      {
+        "seed": 207,
+        "command": [
+          0.75,
+          0.0,
+          0.45
+        ],
+        "start_s": 2.2
+      },
+      {
+        "seed": 506,
+        "command": [
+          0.9,
+          0.0,
+          -0.7
+        ],
+        "start_s": 1.8
+      },
+      {
+        "seed": 826,
+        "command": [
+          0.35,
+          0.0,
+          0.25
+        ],
+        "start_s": 2.4
+      },
+      {
+        "seed": 951,
+        "command": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "start_s": 2.0
+      },
+      {
+        "seed": 1051,
+        "command": [
+          0.75,
+          0.0,
+          0.45
+        ],
+        "start_s": 2.2
+      }
+    ],
+    "disturbances": [
+      {
+        "id": "push120",
+        "kind": "push",
+        "duration_s": 0.16,
+        "force_world_n": [
+          0.0,
+          120.0,
+          0.0
+        ]
+      },
+      {
+        "id": "push300",
+        "kind": "push",
+        "duration_s": 0.16,
+        "force_world_n": [
+          0.0,
+          300.0,
+          0.0
+        ]
+      },
+      {
+        "id": "pushDown500",
+        "kind": "push",
+        "duration_s": 0.16,
+        "force_world_n": [
+          0.0,
+          0.0,
+          -500.0
+        ]
+      },
+      {
+        "id": "pushDown900",
+        "kind": "push",
+        "duration_s": 0.16,
+        "force_world_n": [
+          0.0,
+          0.0,
+          -900.0
+        ]
+      },
+      {
+        "id": "pushDown1400",
+        "kind": "push",
+        "duration_s": 0.16,
+        "force_world_n": [
+          0.0,
+          0.0,
+          -1400.0
+        ]
+      },
+      {
+        "id": "mu015",
+        "kind": "low_friction",
+        "duration_s": 2.0,
+        "sliding_mu": 0.15
+      },
+      {
+        "id": "mu001",
+        "kind": "low_friction",
+        "duration_s": 3.0,
+        "sliding_mu": 0.01
+      },
+      {
+        "id": "bias8",
+        "kind": "torque_bias",
+        "duration_s": 2.0,
+        "bias_nm": [
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "bias24",
+        "kind": "torque_bias",
+        "duration_s": 2.0,
+        "bias_nm": [
+          24,
+          0,
+          0,
+          24,
+          0,
+          0,
+          24,
+          0,
+          0,
+          24,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "frozen_hashes": {
+    "assets/a1_policy/base.yaml": "393e46e92cd6d2863774423398aca65f8938b397584459a57d4b304c5df26a57",
+    "assets/a1_policy/config.yaml": "01d5a196b5679c0ef905fb1ac8234b45be569df3cce83f43c52ea3756f35a758",
+    "assets/a1_policy/LICENSE": "6c18491053290fe1bada9775674b2b14493c4f0fdeab41e013dd5d4c82461d57",
+    "assets/a1_policy/model.pt": "b0045ccca07d13fec36e4dc4981df1d7e4495dd81d0c6b9c4909699520ec0cf6",
+    "assets/unitree_a1/a1.xml": "cd8468fdd5e77bf7393f74c4bf399606a0c52a82dc2cf08d2dcfa163c5da607b",
+    "assets/unitree_a1/assets/calf.obj": "76e4c432d597a15e02d2afd31410b143f421a1d67bc86d7f3802dc6f391f0a1e",
+    "assets/unitree_a1/assets/hip.obj": "db1c7bf190915376e78f7d50ea2ab3b625d1b6edd02ec2ed0d02d7c1e195aabb",
+    "assets/unitree_a1/assets/thigh.obj": "9146a38aeb231b253f5fc132168ae6ce7485502bc6b6fad3d8af088724c620b9",
+    "assets/unitree_a1/assets/thigh_mirror.obj": "03cca79a14e307d00aa303d64dc364f4e62ca16138d58f9789f4e17be3dd2f58",
+    "assets/unitree_a1/assets/trunk.obj": "c29e82d0addb4c7e0f02b59057fccc53e9b6f2b149d4140cc2644712a39b8878",
+    "assets/unitree_a1/assets/trunk_A1.png": "512e8cfa5ebedfc4199afe172590d3d486461e42244ab5d439020111f9fc7e78",
+    "assets/unitree_a1/LICENSE": "2b794acf1e250f5545ae5a47d81e5685ea5488ce077d1087ed8be5f81e9ba5c0",
+    "assets/unitree_a1/scene.xml": "0a9ed1c617bc8adec49e7d460fd36200cd38bf9044563617a3b788c62050881d",
+    "configs/stage01.json": "8b3cc8e79e6e628e884e78ea845d83581765c2011b8a4b8c5075b7b6e1350940"
+  },
+  "pilot": true,
+  "counts": {
+    "normal": 24,
+    "push": 40,
+    "low_friction": 24,
+    "torque_bias": 40,
+    "unknown_combination": 12
+  }
+}

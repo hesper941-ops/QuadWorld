@@ -1,0 +1,32 @@
+{
+  "stage01_config": "configs/stage01.json",
+  "counts": {"normal": 1000, "push": 1250, "low_friction": 1000, "torque_bias": 1250, "unknown_combination": 500},
+  "pilot_counts": {"normal": 24, "push": 40, "low_friction": 24, "torque_bias": 40, "unknown_combination": 12},
+  "seed_bases": {"pilot_known": 20000000, "pilot_unknown": 30000000, "formal_known": 40000000, "formal_unknown": 50000000},
+  "split_seed": 21470,
+  "split_percent": [70, 15, 15],
+  "reference_targets": {"controls": 1000000, "instability_trajectories": 1500},
+  "command_vx_mps": [0.35, 0.9],
+  "command_vy_mps": [-0.08, 0.08],
+  "command_yaw_rad_s": [-0.7, 0.45],
+  "start_ticks": [75, 130],
+  "push_ticks": [6, 10],
+  "push_lateral_n_bands": [[85, 145], [155, 235], [245, 320]],
+  "push_down_n_bands": [[360, 520], [530, 840], [850, 1200]],
+  "push_band_weights": [0.25, 0.30, 0.45],
+  "push_down_fraction": 0.3,
+  "push_down_tilt_deg": [0, 10],
+  "friction_mu": [0.01, 0.15],
+  "friction_ticks": [85, 150],
+  "bias_nm_bands": [[6, 11], [12, 18], [19, 24]],
+  "bias_band_weights": [0.30, 0.26, 0.44],
+  "bias_ticks": [65, 115],
+  "bias_leg_multiplier": [0.85, 1.0],
+  "combination": {
+    "components": ["low_friction", "push"],
+    "push_delay_ticks": [15, 35],
+    "horizontal_force_n": [90, 280],
+    "push_down_fraction": 0.65
+  },
+  "max_replacements_per_slot": 8
+}

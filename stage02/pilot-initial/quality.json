@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "pilot": true,
+  "audited_trajectories": 140,
+  "first_step_history_and_target_audit": true,
+  "raw_checksum_audit": true,
+  "known_unknown_generation_audit": true,
+  "by_kind": {
+    "normal": {
+      "trajectories": 24,
+      "independent_events": 0,
+      "controls": 7200,
+      "covered_components": 0,
+      "overlap_physics_steps": 0,
+      "normal": 24
+    },
+    "push": {
+      "trajectories": 40,
+      "independent_events": 19,
+      "controls": 8599,
+      "covered_components": 40,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 21,
+      "instability": 19
+    },
+    "low_friction": {
+      "trajectories": 24,
+      "independent_events": 0,
+      "controls": 7200,
+      "covered_components": 24,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 24
+    },
+    "torque_bias": {
+      "trajectories": 40,
+      "independent_events": 23,
+      "controls": 8708,
+      "covered_components": 40,
+      "overlap_physics_steps": 0,
+      "disturbed_stable": 17,
+      "instability": 23
+    },
+    "unknown_combination": {
+      "trajectories": 12,
+      "independent_events": 0,
+      "controls": 3600,
+      "covered_components": 24,
+      "overlap_physics_steps": 404,
+      "disturbed_stable": 12
+    }
+  },
+  "cleaning": {
+    "off_grid": 28,
+    "at_or_after_event": 204,
+    "short_history": 3360,
+    "discontinuous_history": 0,
+    "nonfinite_history": 0,
+    "unconfirmed_tail_anchor": 0,
+    "all_class_horizons_censored": 980,
+    "cross_episode_windows_constructed": 0,
+    "usable_anchors": 30875
+  },
+  "horizon_positive": [
+    420,
+    1050,
+    2100
+  ],
+  "horizon_negative": [
+    30455,
+    28355,
+    24855
+  ],
+  "horizon_unknown_at_usable_anchors": [
+    0,
+    1470,
+    3920
+  ],
+  "state_targets": [
+    30659,
+    28559,
+    25059
+  ],
+  "rule_edge_checks": [
+    "short_separate_excursions",
+    "immediate_trunk_contact",
+    "inclusive_horizon",
+    "exclude_at_event_onset",
+    "normal_timeout_censoring",
+    "unconfirmed_tail_censoring"
+  ],
+  "elapsed_s": 4.558736899998621
+}
