@@ -1,0 +1,86 @@
+{
+  "started_utc": "2026-12-15T01:37:39.395455+00:00",
+  "package_versions": {
+    "mujoco": "4.1.0",
+    "numpy": "2.5.5",
+    "torch": "2.11.0+cpu",
+    "PyYAML": "6.0.2",
+    "psutil": "7.2.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "",
+  "logical_cpus": 22,
+  "physical_cpus": 16,
+  "host_ram_bytes": 33819549696,
+  "policy_device": "cpu",
+  "torch_threads": 1,
+  "renderer": false,
+  "input_dt_s": 0.02,
+  "physics_dt_s": 0.005,
+  "pd_updates_per_policy": 4,
+  "joints": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "feet": [
+    "FL",
+    "FR",
+    "RL",
+    "RR"
+  ],
+  "weight_sha256": "b0045ccca07d13fec36e4dc4981df1d7e4495dd81d0c6b9c4909699520ec0cf6",
+  "assets_sha256": {
+    "assets/a1_policy/base.yaml": "393e46e92cd6d2863774423398aca65f8938b397584459a57d4b304c5df26a57",
+    "assets/a1_policy/config.yaml": "01d5a196b5679c0ef905fb1ac8234b45be569df3cce83f43c52ea3756f35a758",
+    "assets/a1_policy/LICENSE": "6c18491053290fe1bada9775674b2b14493c4f0fdeab41e013dd5d4c82461d57",
+    "assets/a1_policy/model.pt": "b0045ccca07d13fec36e4dc4981df1d7e4495dd81d0c6b9c4909699520ec0cf6",
+    "assets/unitree_a1/a1.xml": "cd8468fdd5e77bf7393f74c4bf399606a0c52a82dc2cf08d2dcfa163c5da607b",
+    "assets/unitree_a1/assets/calf.obj": "76e4c432d597a15e02d2afd31410b143f421a1d67bc86d7f3802dc6f391f0a1e",
+    "assets/unitree_a1/assets/hip.obj": "db1c7bf190915376e78f7d50ea2ab3b625d1b6edd02ec2ed0d02d7c1e195aabb",
+    "assets/unitree_a1/assets/thigh.obj": "9146a38aeb231b253f5fc132168ae6ce7485502bc6b6fad3d8af088724c620b9",
+    "assets/unitree_a1/assets/thigh_mirror.obj": "03cca79a14e307d00aa303d64dc364f4e62ca16138d58f9789f4e17be3dd2f58",
+    "assets/unitree_a1/assets/trunk.obj": "c29e82d0addb4c7e0f02b59057fccc53e9b6f2b149d4140cc2644712a39b8878",
+    "assets/unitree_a1/assets/trunk_A1.png": "512e8cfa5ebedfc4199afe172590d3d486461e42244ab5d439020111f9fc7e78",
+    "assets/unitree_a1/LICENSE": "2b794acf1e250f5545ae5a47d81e5685ea5488ce077d1087ed8be5f81e9ba5c0",
+    "assets/unitree_a1/scene.xml": "0a9ed1c617bc8adec49e7d460fd36200cd38bf9044563617a3b788c62050881d"
+  },
+  "horizon_control_steps": [
+    10,
+    25,
+    50
+  ],
+  "reference_height_m": 0.2533440999765213,
+  "height_threshold_m": 0.1393392549870867,
+  "outcomes": {
+    "normal": 6,
+    "disturbed_stable": 28,
+    "instability": 26
+  },
+  "event_causes": {
+    "attitude": 12,
+    "height": 7,
+    "trunk_contact": 7
+  },
+  "control_updates": 13521,
+  "physics_steps": 54042,
+  "control_updates_per_wall_second": 523.7606715025369,
+  "physics_steps_per_wall_second": 2093.4157391716662,
+  "sim_seconds_per_wall_second": 10.467078695858158,
+  "collection_wall_s": 25.815225800004555,
+  "total_wall_s": 26.100938099989435,
+  "rss_after_episodes_sampled_max_bytes": 363577344,
+  "peak_working_set_bytes": 363577344,
+  "trajectory_bytes": 29559723,
+  "estimated_1m_control_updates_wall_s": 1909.2689741886368,
+  "estimated_1m_control_updates_trajectory_bytes": 2186208342.578212
+}

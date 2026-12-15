@@ -1,0 +1,1 @@
+"""QuadWorld stage 01."""
