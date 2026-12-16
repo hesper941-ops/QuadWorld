@@ -1,0 +1,97 @@
+{
+  "stage": "smoke",
+  "spec": {
+    "config": {
+      "dataset": "stage02/dataset",
+      "seeds": [
+        2027,
+        2028,
+        2029
+      ],
+      "train_stride": 5,
+      "horizons_s": [
+        0.2,
+        0.5,
+        1
+      ],
+      "hidden": 96,
+      "latent": 16,
+      "embed": 64,
+      "batch_size": 256,
+      "epochs": 20,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 1,
+      "history_weight": 0.25,
+      "kl_weight": 0.01,
+      "future_weight": 1,
+      "threads": 4,
+      "smoke": {
+        "train": 60,
+        "validation": 30,
+        "epochs": 6
+      },
+      "pilot": {
+        "train": 315,
+        "validation": 135,
+        "epochs": 1
+      }
+    },
+    "source_sha256": {
+      "rssm04.py": "ce8f2a8dc02f5b947fff454fd6b39e0de9a3b2a3d717eb45d3638a732eeec695",
+      "train04.py": "c7cfcb8ef804fa38adb0b932d45bfb8afe662fec72461b78e1f3bcc9fa8de871",
+      "sequence03b.py": "f5daf532adc74b78a40debfc80e2d2ddc29ba9ce5afc6f89352dab4be240364e",
+      "report03b.py": "4ce233f73224e83e34b5ec20f7b718529d46018a116edd38bec05b929cbfb8bd",
+      "train03b.py": "67498ddba97862ac0ef52c8f7572cea80d68261174856ae968b616cdba9f24f8",
+      "baseline_cache.py": "6c1d9e9086b8c645faab6bbdcc8505fd4f5dfbfde76cef36f745b18e878c007a",
+      "data02.py": "ee74e603be1e3f624b94380b34793d3f7c42fe57e3d72959928eeb4d5b05e416"
+    },
+    "environment": {
+      "python": "3.13.5",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.1.3",
+      "sklearn": "1.6.1",
+      "cuda": null,
+      "cudnn": null,
+      "device": "cpu",
+      "system": "Windows",
+      "hardware": ""
+    }
+  },
+  "effective": {
+    "dataset": "stage02/dataset",
+    "seeds": [
+      2027,
+      2028,
+      2029
+    ],
+    "train_stride": 5,
+    "horizons_s": [
+      0.2,
+      0.5,
+      1
+    ],
+    "hidden": 96,
+    "latent": 16,
+    "embed": 64,
+    "batch_size": 256,
+    "epochs": 6,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1,
+    "history_weight": 0.25,
+    "kl_weight": 0.01,
+    "future_weight": 1,
+    "threads": 4,
+    "smoke": {
+      "train": 60,
+      "validation": 30,
+      "epochs": 6
+    },
+    "pilot": {
+      "train": 315,
+      "validation": 135,
+      "epochs": 1
+    }
+  }
+}

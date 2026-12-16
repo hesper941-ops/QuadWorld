@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "replayed_models": 9,
+  "classification_rows": 27,
+  "state_rows": 120,
+  "validation_anchors": 6437,
+  "epochs": 54,
+  "smoke_sha256": "5de4297ca8f127836e9beb0e03f20df203a87e3ee4609844666e3336af72ddf4"
+}

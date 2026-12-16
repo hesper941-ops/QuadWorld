@@ -1,0 +1,4 @@
+# Install in an environment with PyTorch. See docs/stage04.md.
+-r requirements-stage03b.txt
+joblib==1.4.2
+threadpoolctl==3.5.0

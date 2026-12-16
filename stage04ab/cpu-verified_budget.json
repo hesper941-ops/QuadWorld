@@ -1,0 +1,21 @@
+{
+  "source": "cpu",
+  "batch_size": 256,
+  "batches_per_epoch": {
+    "train": 546,
+    "validation": 584
+  },
+  "estimate_epoch_seconds": {
+    "full": 90.72405823004542,
+    "history_only": 89.73613725631932,
+    "no_future_loss": 97.70313126828559
+  },
+  "estimate_total_hours": 4.636055445910839,
+  "excludes": [
+    "setup",
+    "checkpoint I/O",
+    "reporting",
+    "test",
+    "unknown"
+  ]
+}

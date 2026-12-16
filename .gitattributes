@@ -18,3 +18,6 @@ stage03a/*.jsonl -text whitespace=cr-at-eol
 stage03b/**/*.csv -text whitespace=cr-at-eol
 stage03b/**/*.json -text whitespace=cr-at-eol
 stage03b/**/*.jsonl -text whitespace=cr-at-eol
+stage04ab/**/*.json -text whitespace=cr-at-eol
+stage04ab/**/*.csv -text whitespace=cr-at-eol
+stage04ab/**/*.jsonl -text whitespace=cr-at-eol

@@ -1,0 +1,36 @@
+{
+  "dataset": "stage02/dataset",
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "train_stride": 5,
+  "horizons_s": [
+    0.2,
+    0.5,
+    1
+  ],
+  "hidden": 96,
+  "latent": 16,
+  "embed": 64,
+  "batch_size": 256,
+  "epochs": 20,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1,
+  "history_weight": 0.25,
+  "kl_weight": 0.01,
+  "future_weight": 1,
+  "threads": 4,
+  "smoke": {
+    "train": 60,
+    "validation": 30,
+    "epochs": 6
+  },
+  "pilot": {
+    "train": 315,
+    "validation": 135,
+    "epochs": 1
+  }
+}

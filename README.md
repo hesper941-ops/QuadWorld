@@ -40,6 +40,12 @@ $qw = '.venv-cpu/Scripts/python.exe'
 
 [验证记录](stage03b/阶段03B验证记录.md) · [本地与单卡复现](docs/stage03b.md) · [学习曲线](stage03b/formal/learning.png) · [未知组合评分分布](stage03b/acceptance/risk_by_label.csv)
 
+## 阶段 04A / 04B 闭环世界模型
+
+RSSM 设计与本地验证已通过人工验收。以 25 帧历史编码确定性记忆和随机潜变量，按恒定指令推演 50 步，在第 10、25、50 步联合评价状态与风险。完整模型和两组消融已完成三种子 CPU 小样本验证。小验证集只有 10 个独立事件，不能据此判断正式模型排序。
+
+[架构与损失](docs/rssm04.md) · [试跑和复核](stage04ab/阶段04AB验证记录.md) · [复现指南](docs/stage04.md) · [配置](configs/stage04.json)
+
 ## 工程约定
 
 | 路径 | 内容 |
