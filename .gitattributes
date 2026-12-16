@@ -10,3 +10,8 @@ stage02/dataset/** -text
 stage02/pilot/*.json -text
 stage02/pilot-initial/*.json -text
 stage01/sources/d5rl_access.json -text
+
+# 公开归档中的数值证据保留原字节
+stage03a/*.csv -text whitespace=cr-at-eol
+stage03a/*.json -text whitespace=cr-at-eol
+stage03a/*.jsonl -text whitespace=cr-at-eol

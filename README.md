@@ -28,6 +28,12 @@ $qw = '.venv-cpu/Scripts/python.exe'
 
 [五张 EDA 图表和特征统计](stage02/dataset/eda) · [阶段 02 复现指南](stage02/复现指南.md)
 
+## 阶段 03A 传统分类基线
+
+已通过人工验收。基于 255 维统计特征，在冻结的常规测试集上，三个种子的 1.0 s 平均 AP 为 RF 0.5562、XGBoost 0.5811。未知组合分别为 0.2732、0.2575。验证集决定参数与阈值。原始轨迹和逐窗数组由获授权的交付渠道提供。
+
+[验证记录与复现命令](stage03a/阶段03A验证记录.md) · [逐种子指标](stage03a/metrics_by_seed.csv) · [训练规模曲线](stage03a/figures/scale_validation.png) · [环境](requirements-baseline.txt)
+
 ## 工程约定
 
 | 路径 | 内容 |
@@ -39,4 +45,4 @@ $qw = '.venv-cpu/Scripts/python.exe'
 
 大型数据、视频、模型权重和打包文件由原工程或已获授权的交付渠道管理。源码发布范围及第三方资源来源见 [第三方资源与授权](docs/第三方资源.md)。
 
-`main` 保存已人工验收的稳定版本，`dev` 用于日常开发。公开仓库创建、提交、推送、合并、打 Tag 与发布 Release 逐项确认。 [仓库操作规则](AGENTS.md)
+仅使用 `main`，开发变更按阶段隔离，验收后经确认提交和推送。公开仓库创建、提交、推送、合并、打 Tag 与发布 Release 逐项确认。 [仓库操作规则](AGENTS.md)

@@ -1,0 +1,10 @@
+{
+  "freeze_sha256": "024090f6ffac52c6294bce2473d4c31d34b8cbf51e218f9bb71dfa45a39267a0",
+  "counts": {
+    "validation": 18,
+    "test": 18,
+    "unknown": 18
+  },
+  "heldout_config_changes": 0,
+  "scope": "fixed validation, sealed test and unknown"
+}
