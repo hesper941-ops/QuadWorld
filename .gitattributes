@@ -15,3 +15,6 @@ stage01/sources/d5rl_access.json -text
 stage03a/*.csv -text whitespace=cr-at-eol
 stage03a/*.json -text whitespace=cr-at-eol
 stage03a/*.jsonl -text whitespace=cr-at-eol
+stage03b/**/*.csv -text whitespace=cr-at-eol
+stage03b/**/*.json -text whitespace=cr-at-eol
+stage03b/**/*.jsonl -text whitespace=cr-at-eol

@@ -1,0 +1,7 @@
+# Install in a PyTorch CPU or CUDA environment with Python 3.11 to 3.13.
+numpy==2.1.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+psutil>=5.9
+filelock>=3.12

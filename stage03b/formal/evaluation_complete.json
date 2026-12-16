@@ -1,0 +1,53 @@
+{
+  "freeze_sha256": "d2f35146e54687049ca1beb47429b754da7e0e645e106b03da1069edf8c0333f",
+  "results": {
+    "test": {
+      "auxiliary_2027.npz": "114c89590092de3a961fdcecd5cfed9494a59cb12f5b1c6394070fcf24e915bf",
+      "auxiliary_2027_pr.npz": "5538f6a86fe8222db42e6889b809f15104d12fe7e73e84f21fc156d5994e6867",
+      "auxiliary_2028.npz": "125ab0e260431cde670aa7a35b316504dfc8ba7d443928f1a989e5e535ee3480",
+      "auxiliary_2028_pr.npz": "0d95e4bd35ccc70e61552cc0046b86894b8d44605096d3e62e5039030b754928",
+      "auxiliary_2029.npz": "6314da7212b7cca78f9385f312fcc5ccaf8de923afab2637dafca0fc1662d79b",
+      "auxiliary_2029_pr.npz": "d32ec83ae6810f97a0c8947bbfd102e0e7f999f72e168c8c7a2cf30e7a92cbba",
+      "classification_by_seed.csv": "406874b53d6f1cd14012e67ee535076aae1e5dc4b0727c97774708ee4435f48e",
+      "classification_summary.csv": "df0c1fe20f8c9c9d81e7db3ceba087ceabade55c7307ffcac7e4c2ac27d85905",
+      "classifier_2027.npz": "06e860b34c0902bd5da728e947952996e93aa76e6049d142f37835cf8475e8d7",
+      "classifier_2027_pr.npz": "3520b0390e24664448b193f32fb84546008031588cf52291970029e7c9ba72c0",
+      "classifier_2028.npz": "056f3e28851790032e7dc4002c329dbc0c791d561d6ac8243a14d88981d7f90d",
+      "classifier_2028_pr.npz": "96cadc40517ded4e78dfd988752f943d12f40458d8a4fbfbee8385fd1ea093cb",
+      "classifier_2029.npz": "6769707c87c78ba3c740b648ec6d49031d0074294fbf726842e6ef92a046d63c",
+      "classifier_2029_pr.npz": "c3b93e421f701ccbf732f3d56262250d3fce76ea8f15d9df25b33f2f64799b3b",
+      "forecast_2027.npz": "387d2a079dd7ad1f0f06e327e2b98c636cc59f7ff78c62e8b8d513e0b47aa00e",
+      "forecast_2028.npz": "7e9bfd3ee3c240984c3a538e1a8251596bcfdc6bb908dbb04f21481368c3e308",
+      "forecast_2029.npz": "d6169fece748b560636ad748a9aaab986b98c051e5512cfb0fd9273b7937dcf9",
+      "hold.npz": "a1addc511d7d5fbf4534efa9e802e645bac8c6c94048a63d6410a24dc9df8314",
+      "index.npz": "fa260c6fcf36249ded74b1e67180fc41f8acfc30922c4f7228f80f7bf94abcbd",
+      "pr.png": "ff2aa69d3503aa5282ba609236fba6ad14e37c5075b5095be5f0e1528051543f",
+      "state_by_seed.csv": "25d1572b188cd6f3d454f0c3204cfe0e67805b0ddfb60e896117c9fcc7abb330",
+      "state_summary.csv": "b5e39af161da2ae4c83bc42ad14654d533182ff2ed9deb7b2ca490e0ea08ffc2"
+    },
+    "unknown": {
+      "auxiliary_2027.npz": "fdc2cedc966ae384868013ebe1866df452c2fc1672209a123b896b89880226a2",
+      "auxiliary_2027_pr.npz": "33ea5cc5fd4e42863ced421817106e5d68c51d087425c44f341cc494fef991f5",
+      "auxiliary_2028.npz": "f23cc4aed9dcc5fac5ca0760eb98096a747398c65b1909481e00ad3edfcc0d11",
+      "auxiliary_2028_pr.npz": "a8b91f67e0302c4345bb6e3d717a952c32a24f48bc022c99efbe8f27f6428c07",
+      "auxiliary_2029.npz": "b9f0e8b8d04309e14ac26dea79641e9f2077216e25a1b9ebdb62a3a93c98933e",
+      "auxiliary_2029_pr.npz": "55f3fd0e665860ba394587a5ed84cff0a3ecbfb26513b352b953642f2a064205",
+      "classification_by_seed.csv": "4fe4e231c5259f0fe2693af6da26441ab3b9ac1da9882032e248bc0d2a69aa1f",
+      "classification_summary.csv": "a42dac2ad07c265fe363d0ca90ab97e7b301197d4db9060c992b78facabae52c",
+      "classifier_2027.npz": "f30e02d3443a8bffc47f7e90aa510ccb45b76605c083555601afc12172419822",
+      "classifier_2027_pr.npz": "32d57b88a78296cdb41ed685c46d331c8f8994f771a536467371ecd75d784954",
+      "classifier_2028.npz": "f4ee0522e125f3aab45f2fc6a11cc45f6c0a4daeb37be6c6191f4d610429cf1e",
+      "classifier_2028_pr.npz": "a9a5a1d1a605640834d88423e91d47f0793d1ffb8f7357642be96685867981da",
+      "classifier_2029.npz": "f49c38e270e7e2fdae97db43649fa486d6bb6c7991ae6ec5670b5e37cc702fbb",
+      "classifier_2029_pr.npz": "d424c4bf508b71369b51065b26aaec2370fcc1b572d0f24a25e96a650c603eb6",
+      "forecast_2027.npz": "3592b2eaeb5533f3fee7bcd1fd07439dcb30251a05e23f1f79085fef67ecfaf6",
+      "forecast_2028.npz": "8638ba86e42dc1d49d15bd1dc61748c34528d7c014a9e1f4a52998abb3fbe500",
+      "forecast_2029.npz": "2b02713045a36bfa4d0ba5d179836eaca129e6daec2d244a13ed3be50c64107f",
+      "hold.npz": "049233e3375850901a4dc32badc0537abf6c7a931334027a0f90e9aab08cbd8b",
+      "index.npz": "8ca73216de5c7df5e35da79a6715b429247ff96f9ff648f69e647113e34011bd",
+      "pr.png": "d96f8a21bd1c432b22638b6c38fdd8f7b7a2217b7ada9b7e8a53621a861d2fb8",
+      "state_by_seed.csv": "240e1cc9386309e33c86541082fcac753c07af7cd71e109e5230a6c4deaaab94",
+      "state_summary.csv": "09624598a6224cc6963ceb39ce3658aeb2e01deeb342e23d53fc3561395492ea"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "phase": "train",
+  "spec": {
+    "config": {
+      "dataset": "stage02/dataset",
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "seeds": [
+        2027,
+        2028,
+        2029
+      ],
+      "train_stride": 5,
+      "batch_size": 256,
+      "hidden_size": 96,
+      "epochs": 20,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 1.0,
+      "aux_state_weight": 1.0,
+      "cpu_threads": 4
+    },
+    "environment": {
+      "python": "3.12.3",
+      "torch": "2.8.0+cu128",
+      "numpy": "2.1.3",
+      "sklearn": "1.6.1",
+      "cuda": "12.8",
+      "cudnn": 91002,
+      "device": "cuda",
+      "system": "Linux",
+      "hardware": "NVIDIA GeForce RTX 4090"
+    },
+    "source_sha256": {
+      "data02.py": "ee74e603be1e3f624b94380b34793d3f7c42fe57e3d72959928eeb4d5b05e416",
+      "baseline_cache.py": "6c1d9e9086b8c645faab6bbdcc8505fd4f5dfbfde76cef36f745b18e878c007a",
+      "sequence03b.py": "f5daf532adc74b78a40debfc80e2d2ddc29ba9ce5afc6f89352dab4be240364e",
+      "report03b.py": "4ce233f73224e83e34b5ec20f7b718529d46018a116edd38bec05b929cbfb8bd",
+      "train03b.py": "67498ddba97862ac0ef52c8f7572cea80d68261174856ae968b616cdba9f24f8"
+    },
+    "stage02_sha256": "f7246f85403faa3545736399dd55083d3410322293041d87a92b043d9fffb047"
+  },
+  "effective": {
+    "dataset": "stage02/dataset",
+    "horizons_s": [
+      0.2,
+      0.5,
+      1.0
+    ],
+    "seeds": [
+      2027,
+      2028,
+      2029
+    ],
+    "train_stride": 5,
+    "batch_size": 256,
+    "hidden_size": 96,
+    "epochs": 20,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "aux_state_weight": 1.0,
+    "cpu_threads": 4
+  },
+  "limits": [
+    null,
+    null
+  ]
+}

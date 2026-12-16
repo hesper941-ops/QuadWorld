@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "model": "classifier",
+      "seed": 2027,
+      "best_epoch": 1,
+      "weights": "classifier_2027/best.pt",
+      "weights_sha256": "59cbe65dc98dd789254219ac3ce5505b954e24bb1b718f54d917557f991ab5d9",
+      "causal_check": true,
+      "thresholds": [
+        0.9442958831787109,
+        0.8748940229415894,
+        0.6568031907081604
+      ]
+    },
+    {
+      "model": "forecast",
+      "seed": 2027,
+      "best_epoch": 1,
+      "weights": "forecast_2027/best.pt",
+      "weights_sha256": "7386635e74053bb080e9d19421de1b2dac9ab5c8e4b8348ee0c6584cc10c7d9a",
+      "causal_check": true
+    },
+    {
+      "model": "auxiliary",
+      "seed": 2027,
+      "best_epoch": 1,
+      "weights": "auxiliary_2027/best.pt",
+      "weights_sha256": "c2eb4c2f9585136ee3d58740d2e5977c05af0017739dcfbcc53f6ee8bf288c8e",
+      "causal_check": true,
+      "thresholds": [
+        0.9349102973937988,
+        0.8430326581001282,
+        0.7084054350852966
+      ]
+    }
+  ],
+  "validation_sha256": {
+    "auxiliary_2027.npz": "8bda2d79711a45adbb12e250898ebc0baf9030ad6dcc880b1a279e5b6790bf8f",
+    "auxiliary_2027_pr.npz": "4f79ebd4ea5abac92b8903877f944ff3ec30b92ef53ed100aff0e7ff5de471eb",
+    "classification_by_seed.csv": "2b72a69a9288ba0dce11de133a7f1bda77468d321f9b7f1d2a03dd015e396aba",
+    "classification_summary.csv": "5568f3a4e1dbead88628a9662fde20acca723d79eb5e925dca0c756059b84def",
+    "classifier_2027.npz": "31d3f13269a14d0a26a0a396d52e593506f8d64849d1fcdceb58e7d8e98997b8",
+    "classifier_2027_pr.npz": "46340b427c477dd6572ec044e5743055786a6a491fd44e1b228f2e9f00118b62",
+    "forecast_2027.npz": "61a8de131a95e178275a26e1d8bdb395431c5462bf6e855c26bd3fb514374620",
+    "hold.npz": "138ce69d1f380cfd5ba12498510098aac3c645b0b7016ecd9b28718cd1b511f9",
+    "index.npz": "9d3063191d1b044b1331aebf4db153d61dd17eff3294d55628e0e867d6755217",
+    "pr.png": "cce0f2d651748d0a8dbce85c0d460a515de2112dcd259cf00aec26549fec343a",
+    "state_by_seed.csv": "8df9ba3e8915f040da95059b0ba9d9f2cb7aaa2dad4efeb204a181cb94c81af1",
+    "state_summary.csv": "98f2ba59add8098ffd8d3f3d948c6127a48a925c6707e96f6448f7240f5d801b"
+  },
+  "run_sha256": "31bfc6d963549e3e90404697f97dfb8776a096f32cfa9e2e4cd890a92600ab67",
+  "weights_sha256": "9caa0ea05a7908f6652b6f61fd3c26e3ec17d255ba0c737d161d5f56690fc89e",
+  "completed_utc": "2026-12-16T06:54:53.373897+00:00"
+}

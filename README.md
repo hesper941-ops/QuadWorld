@@ -34,6 +34,12 @@ $qw = '.venv-cpu/Scripts/python.exe'
 
 [验证记录与复现命令](stage03a/阶段03A验证记录.md) · [逐种子指标](stage03a/metrics_by_seed.csv) · [训练规模曲线](stage03a/figures/scale_validation.png) · [环境](requirements-baseline.txt)
 
+## 阶段 03B 时序模型
+
+三种子训练与复核完成。常规测试 1.0 s AP 为 LSTM 直接分类 0.6086、预测辅助分类 0.6108。未知组合分别为 0.2778、0.2675，两个模型沿用验证集阈值的窗口召回率均低于 1%。状态预测和分类使用各自的有效掩码。
+
+[验证记录](stage03b/阶段03B验证记录.md) · [本地与单卡复现](docs/stage03b.md) · [学习曲线](stage03b/formal/learning.png) · [未知组合评分分布](stage03b/acceptance/risk_by_label.csv)
+
 ## 工程约定
 
 | 路径 | 内容 |

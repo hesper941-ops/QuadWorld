@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "epochs": 180,
+  "models": 9,
+  "freeze_sha256": "d2f35146e54687049ca1beb47429b754da7e0e645e106b03da1069edf8c0333f",
+  "formal_splits": {
+    "unknown": 500,
+    "validation": 675,
+    "train": 3150,
+    "test": 675
+  },
+  "result_files": 66,
+  "classification_rows": 54,
+  "state_rows": 252,
+  "freeze_utc": "2026-12-16T07:05:38.421469+00:00",
+  "evaluation_start_utc": "2026-12-16T07:05:41.855897+00:00",
+  "train_s": 403.10196256637573,
+  "evaluation_s": 50.86112100444734,
+  "peak_rss_bytes": 1886978048,
+  "peak_allocated_bytes": 383388672,
+  "peak_reserved_bytes": 432013312,
+  "stage03a_indices_checked": true,
+  "transfer_manifest_sha256": "a6749297dfc1d04f42db83139dfcd484e8bc61c5399e0767d6d798c853613385"
+}
