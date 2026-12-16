@@ -26,3 +26,6 @@ stage04c/**/*.csv -text whitespace=cr-at-eol
 stage04c/**/*.jsonl -text whitespace=cr-at-eol
 stage04c/**/*.txt -text whitespace=cr-at-eol
 stage04c/**/*.sha256 -text whitespace=cr-at-eol
+stage05/**/*.csv -text whitespace=cr-at-eol
+stage05/**/*.json -text whitespace=cr-at-eol
+stage05/**/*.txt -text whitespace=cr-at-eol

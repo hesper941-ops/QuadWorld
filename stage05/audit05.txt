@@ -1,0 +1,4 @@
+2026-12-16T17:04:44.629782+00:00 validation independent checks passed
+2026-12-16T17:04:47.304629+00:00 test independent checks passed
+2026-12-16T17:04:49.261615+00:00 unknown independent checks passed
+{'passed': True, 'completed': '2026-12-16T17:04:49.262011+00:00', 'seal': '65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500', 'optimal_thresholds': 21, 'policies_checked': 63, 'alarm_rows': 8780, 'event_rows': 14616}

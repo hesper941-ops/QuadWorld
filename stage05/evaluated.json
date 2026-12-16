@@ -1,0 +1,26 @@
+{
+  "start_utc": "2026-12-16T17:00:45.682196+00:00",
+  "end_utc": "2026-12-16T17:02:09.869685+00:00",
+  "freeze": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "rows": {
+    "alarms": 8780,
+    "events": 14616,
+    "alarm_groups": 1050,
+    "warning": 63,
+    "slices": 3150,
+    "classification": 189,
+    "risk": 5565
+  },
+  "sha256": {
+    "alarms.csv": "b9e3155cc2c0f07cd85f5f057ad2e28a34c2394aa5cc460263c78e24102f15e1",
+    "events.csv": "32829fb33ad274af48fac30c21fc1cbf129caeea24737e1a292c21568754c04e",
+    "alarm_groups.csv": "823288726a4dd9462ab5883ce59116b27d2c5041a2625445443cfebfa534d2b2",
+    "warning.csv": "ee84794f464e859321d8b47b40660b5e9cfb1ec326bcfa455d6088bfa7fac52d",
+    "slices.csv": "000083183b124abe0fbb5682bbeb7634371eb8bd8a59141552145c4005fd83f0",
+    "classification.csv": "ca37f0d1eb099236cf8bcfe1d5d0243d8ecd2ce44bc3563988444c673b254aa6",
+    "risk.csv": "8cc88324c4d8d451632bc2140f609e748d615fa11293ec23ff4c1a4314d007f2",
+    "test_windows.npz": "f165a0bfb93bd22370f42239e0dd87044fa1d0bc35c7711079fc965b966aad90",
+    "unknown_windows.npz": "3361811a61d327a382f13ddb3e559506f90c387963dd85e8a7b24b39a0c54807",
+    "validation_windows.npz": "1914c059ea66bb8fd1b3d1cea8fc22c8970b7be05570c2677a4a4af357fe9f00"
+  }
+}

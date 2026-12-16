@@ -1,0 +1,4 @@
+2026-12-16T17:16:47.716164+00:00 validation 149429 windows checked
+2026-12-16T17:16:51.157561+00:00 test 149598 windows checked
+2026-12-16T17:16:53.082081+00:00 unknown 87489 windows checked
+189 metrics rows and all frozen classification thresholds checked

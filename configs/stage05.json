@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "hz": 50,
+  "horizon_s": 1,
+  "consecutive": 3,
+  "budget_per_min": 0.5,
+  "threshold_rule": "score >= threshold; maximize unique events detected, then minimize negative alarms, then maximize threshold",
+  "evolution_bins_s": [
+    0.1,
+    0.25,
+    0.5,
+    1
+  ],
+  "timing": {
+    "threads": 1,
+    "warmup": 30,
+    "samples": 300,
+    "seed": 2027
+  },
+  "case_model": "full",
+  "case_seed": 2027
+}

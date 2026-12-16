@@ -1,0 +1,11 @@
+test 1 9935 9950
+test 5 9859 9950
+test 10 8917 9950
+test 25 5932 9950
+test 50 957 9950
+unknown 1 14694 14900
+unknown 5 13642 14900
+unknown 10 12164 14900
+unknown 25 7694 14900
+unknown 50 244 14900
+200 step counts agree with 04C
