@@ -1,0 +1,85 @@
+{
+  "seed_base": 85070000,
+  "design_seed": 85069998,
+  "bootstrap_seed": 85069997,
+  "replicates": 5000,
+  "horizontal_bands_n": [
+    [
+      90,
+      128
+    ],
+    [
+      128,
+      166
+    ],
+    [
+      166,
+      204
+    ],
+    [
+      204,
+      242
+    ],
+    [
+      242,
+      280
+    ]
+  ],
+  "down_bands_n": [
+    [
+      360,
+      528
+    ],
+    [
+      528,
+      696
+    ],
+    [
+      696,
+      864
+    ],
+    [
+      864,
+      1032
+    ],
+    [
+      1032,
+      1200
+    ]
+  ],
+  "phase_centers": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "duration_ticks": 8,
+  "friction_duration_ticks": 120,
+  "delay_range_ticks": [
+    15,
+    35
+  ],
+  "mu_range": [
+    0.01,
+    0.15
+  ],
+  "normal_contact_mu": 0.8,
+  "conditions": [
+    "N",
+    "L",
+    "P",
+    "LP"
+  ],
+  "post_ticks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    25,
+    50
+  ],
+  "stage05_seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500"
+}

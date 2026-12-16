@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "blocks": 2,
+  "trajectories": 8,
+  "controls": 2024,
+  "all_pre_histories_identical": true,
+  "reset_replay": true,
+  "all_contacts_verified": true,
+  "all_wrenches_verified": true,
+  "truncated": 2,
+  "wall_s": 13.793000099998608,
+  "workers": 2,
+  "manifest": "d454e97e8764a80bdedfe2a90c797b505a9104e0c186b5216c2f9c9324ecd022",
+  "design": "84238609c645bba566ccfa0760200ad7b4151e0f934be889bc1e1a33db853bb5"
+}

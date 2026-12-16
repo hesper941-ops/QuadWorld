@@ -1,0 +1,31 @@
+{
+  "start": "2026-12-16T17:32:41.650833+00:00",
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "manifest": "cb5cb0207717a52c9c0f40e8a15ea09255575efdcfbb044f8740ef7aca10aa36",
+  "windows": 46230,
+  "weights": {
+    "outputs/stage03b/formal/classifier_2027/best.pt": "cb0ed78581a1cf7209c1524c073cfc6efe8696cae2a6e1f7cdbdbb534b728094",
+    "outputs/stage03b/formal/auxiliary_2027/best.pt": "8fa793878ec9f2e6e57aeee4f823a006528deca515516972df40063895d3c94d",
+    "outputs/stage03b/formal/classifier_2028/best.pt": "094e6515fc91d01da279d5c88a86d154a2c3217b31e09175257f5098c4773a75",
+    "outputs/stage03b/formal/auxiliary_2028/best.pt": "11beebb255c4f614a1b039f7fa7c07a27d5bd188ae30358022a9fe39aa038fa6",
+    "outputs/stage03b/formal/classifier_2029/best.pt": "993c7b14c924f209145914c1e13e141c977652619b0828450e8b920a888a779d",
+    "outputs/stage03b/formal/auxiliary_2029/best.pt": "538453e31d48e81a02160b08ac336d301fc17441794b5739455ec69de3a32095",
+    "outputs/stage04c/formal/full_2027/best.pt": "c5159c281d2531fc383ac07451db7e9d47da5435da0c74cdfec14c829a999227",
+    "outputs/stage04c/formal/history_only_2027/best.pt": "0a70d8922e8507a487e74c44856f8305a0567967b15a1ec66b9a9d6d7f1e8b3a",
+    "outputs/stage04c/formal/no_future_loss_2027/best.pt": "d433f876324212729d076a8470237f30e426806633c52c834d6057bd1f3a7e85",
+    "outputs/stage04c/formal/full_2028/best.pt": "b691646970d910adf73a9b890e68524ff9f7642078ea030c4befc1f8b6f08845",
+    "outputs/stage04c/formal/history_only_2028/best.pt": "8f8f14a23965a922b795aad7865c2c15320afce9dcc649ca3020f447d94b8846",
+    "outputs/stage04c/formal/no_future_loss_2028/best.pt": "744ede9cb8dd8d2bdceb68bea69e9ab99919a3244cc306f347c916b36027204d",
+    "outputs/stage04c/formal/full_2029/best.pt": "f8857f2f162cbbc9e482161243b8b5f1c10eb0f59b66b271a636717b6ef589aa",
+    "outputs/stage04c/formal/history_only_2029/best.pt": "2eb27fc07815886e337cc0067be76a41bcdad1264b7369c04cc0a54cf8dd6ed5",
+    "outputs/stage04c/formal/no_future_loss_2029/best.pt": "dca56e641b4c050703621b7ff92a439598caa4b620c8f60dd98edfdd00858549"
+  },
+  "torch": "2.11.0+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "end": "2026-12-16T17:34:46.621588+00:00",
+  "wall_s": 124.97079870000016,
+  "sha256": "8ebe96dfa855ab79b225476172d0d108bab6b2c24856daede3d463b545ff86da"
+}

@@ -1,0 +1,28 @@
+{
+  "end": "2026-12-16T17:34:57.954847+00:00",
+  "seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "rows": {
+    "motion_points": 2025,
+    "motion": 200,
+    "conditions": 52,
+    "event_pairs": 13,
+    "episodes": 4200,
+    "metrics": 1092,
+    "paired_scores": 3850,
+    "contrasts": 2310,
+    "alarms": 199,
+    "metrics_summary": 364
+  },
+  "files": {
+    "motion_points": "9a5dc350de8984525215143c85272036ea9e8a1fb5fdbed5af1ed4abb0952b05",
+    "motion": "94af5f85f8f574f62b122ea84361826720ea14a97258ef0861a6447ebf6c2379",
+    "conditions": "720041f7b5e74bfd5743be5e7a217fa9aa6506cd333ddfd8bced030e84a23685",
+    "event_pairs": "0f646890845a0ffcfa22a59058a0098707ea5f63594e386035c5b615870231e8",
+    "episodes": "75705c65d45ccc4ad0bb2018b70bbb4256eb2c6aed449d1b422969fa53e873a8",
+    "metrics": "264a160fa6c28f02ff6fca028010d430a0c6581004df9f3f6c091d9cd8567f4a",
+    "paired_scores": "3d4e8bca09d0e0d3fee31812d9f1d0ca6d1354e4578bf54a5c71681c60b9d979",
+    "contrasts": "79e77ed664948c567684c101c3339279bc341c16b62bd1a60533f38d75fbc798",
+    "alarms": "d7e09cbba135325f4d9272e8c6b0d99e71e991db5affaa9c4bd709d8f4f3fb03",
+    "metrics_summary": "c568ddb3b0107e00250d08fb7fb8ff3f11e193f00b5dda686ebb5780107ad080"
+  }
+}

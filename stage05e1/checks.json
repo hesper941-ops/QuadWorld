@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "utc": "2026-12-16T17:35:17.561845+00:00",
+  "blocks": 50,
+  "tracks": 200,
+  "all_new_seeds": true,
+  "pre_score_max": 3.0547380447387695e-07,
+  "alerts": 199,
+  "model_tracks": 4200,
+  "windows": 46230,
+  "counts": {
+    "N": 50,
+    "L": 50,
+    "P": 50,
+    "LP": 50
+  },
+  "hash": "a5189ec5b858dc64b49f40d0908896c5a123f8ddd0d3117ccf4994f17bc254db"
+}
