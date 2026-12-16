@@ -1,0 +1,4 @@
+train {'split': 'train', 'episodes': 3150, 'events': 927, 'controls': 798176, 'stride': 5, 'anchors': 139736, 'negative_positive': [[137882, 1854], [128432, 4635], [112682, 9270]], 'state_valid': [138736, 129286, 113536]}
+validation {'split': 'validation', 'episodes': 675, 'events': 199, 'controls': 170773, 'stride': 1, 'anchors': 149429, 'negative_positive': [[147439, 1990], [137314, 4975], [120439, 9950]], 'state_valid': [148340, 138215, 121340]}
+test {'split': 'test', 'episodes': 675, 'events': 199, 'controls': 170982, 'stride': 1, 'anchors': 149598, 'negative_positive': [[147608, 1990], [137483, 4975], [120608, 9950]], 'state_valid': [148565, 138440, 121565]}
+unknown {'split': 'unknown', 'episodes': 500, 'events': 298, 'controls': 101482, 'stride': 1, 'anchors': 87489, 'negative_positive': [[84509, 2980], [77009, 7450], [64509, 14900]], 'state_valid': [84753, 77253, 64753]}

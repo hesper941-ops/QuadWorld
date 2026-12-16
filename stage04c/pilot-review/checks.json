@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "splits": [
+    "train",
+    "validation"
+  ],
+  "sha256": "1606356f521db45086af8d188e25a3f49606b2481c2b345764c377270b79611f",
+  "models": 3,
+  "epochs": 3,
+  "checked_scores": 9,
+  "cpu_replay": true,
+  "sample_replay": false,
+  "replay_model_windows": 87156,
+  "checked_state_rows": 48
+}

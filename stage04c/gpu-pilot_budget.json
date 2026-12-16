@@ -1,0 +1,21 @@
+{
+  "source": "cuda",
+  "batch_size": 256,
+  "batches_per_epoch": {
+    "train": 546,
+    "validation": 584
+  },
+  "estimate_epoch_seconds": {
+    "full": 60.89618802117456,
+    "history_only": 59.3087912572123,
+    "no_future_loss": 55.737643305332085
+  },
+  "estimate_total_hours": 2.932377043061983,
+  "excludes": [
+    "setup",
+    "checkpoint I/O",
+    "reporting",
+    "test",
+    "unknown"
+  ]
+}

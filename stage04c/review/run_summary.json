@@ -1,0 +1,18 @@
+{
+  "train_start_utc": "2026-12-16T13:16:49.585155+00:00",
+  "frozen_utc": "2026-12-16T16:13:41.378120+00:00",
+  "evaluation_start_utc": "2026-12-16T16:13:45.447418+00:00",
+  "end_utc": "2026-12-16T16:17:31.585439+00:00",
+  "train_wall_s": 10611.79353624396,
+  "evaluation_wall_s": 226.1375526227057,
+  "epoch_training_s": 8376.769777968526,
+  "epoch_validation_s": 2077.789912723005,
+  "throughput_windows_per_s": 3002.646684423957,
+  "peak_process_bytes": 2072158208,
+  "peak_allocated_bytes": 383752192,
+  "peak_reserved_bytes": 452984832,
+  "gpu_samples": 48,
+  "gpu_sample_last": "2026/12/16 21:20:42.124",
+  "gpu_partial_max_mib": 954,
+  "freeze_sha256": "283be3f8c9ad3166e6347c2abae98222e480389cc445db2670a94177f81f6e69"
+}
