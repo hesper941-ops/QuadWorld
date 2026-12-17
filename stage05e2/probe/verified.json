@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "allocation": "6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce",
+  "blocks": 10,
+  "trajectories": 40,
+  "controls": 10582,
+  "all_pre_histories_identical": true,
+  "reset_replay": true,
+  "all_contacts_verified": true,
+  "all_wrenches_verified": true,
+  "truncated": 3,
+  "wall_s": 13.371797299994796,
+  "workers": 6,
+  "resumed": false,
+  "end": "2026-12-16T18:17:47.937210+00:00",
+  "manifest": "390c7236a2649d61ac9324c955603ec31ae6840393af6378b2138cb41597e2e7",
+  "config": "9bab9d47f655f60138f80b6a8576586c304e9fed0f53b7176a4f8b38419e2a30"
+}

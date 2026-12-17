@@ -1,0 +1,105 @@
+{
+  "seed_base": 85200000,
+  "design_seed": 85199828,
+  "probe_seed": 85201000,
+  "conditions": [
+    "N",
+    "L",
+    "P",
+    "LP"
+  ],
+  "normal_contact_mu": 0.8,
+  "friction_duration_ticks": 120,
+  "mu_edges": [
+    0.01,
+    0.025,
+    0.05,
+    0.085,
+    0.13,
+    0.2
+  ],
+  "force_edges": {
+    "down": [
+      280,
+      400,
+      490,
+      565,
+      660,
+      820
+    ],
+    "horizontal": [
+      145,
+      190,
+      220,
+      250,
+      280,
+      330
+    ]
+  },
+  "duration_ticks": {
+    "down": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "horizontal": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "phase_centers": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "offsets": {
+    "train": [
+      0,
+      1,
+      2
+    ],
+    "validation": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      4
+    ]
+  },
+  "stage05_seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "baseline_models": [
+    "rf",
+    "xgb",
+    "classifier",
+    "auxiliary",
+    "full",
+    "history_only",
+    "no_future_loss"
+  ],
+  "comparison": [
+    "xgb",
+    "classifier",
+    "full"
+  ],
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "train_stride": 5,
+  "protocol": {
+    "primary": "1 s AP and 3 consecutive scores >= V1 alarm threshold, full rate",
+    "selection": "V1 validation + V2 validation, no V2 test tuning",
+    "test": "seal all baseline test metrics separately until both arms frozen",
+    "exposure": "all eligible negative steps / 3000",
+    "primary_transfer": "LP on unseen direction x mu_bin x duration; report all arms separately"
+  }
+}

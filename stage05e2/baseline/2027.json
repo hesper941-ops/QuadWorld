@@ -1,0 +1,23 @@
+{
+  "start": "2026-12-16T18:22:09.746799+00:00",
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "manifest": "d4a174ce1b53f0bcb013276164bae9086cf71d3eda7537426b46b138c98aa1df",
+  "windows": 231515,
+  "weights": {
+    "outputs/stage03b/formal/classifier_2027/best.pt": "cb0ed78581a1cf7209c1524c073cfc6efe8696cae2a6e1f7cdbdbb534b728094",
+    "outputs/stage03b/formal/auxiliary_2027/best.pt": "8fa793878ec9f2e6e57aeee4f823a006528deca515516972df40063895d3c94d",
+    "outputs/stage04c/formal/full_2027/best.pt": "c5159c281d2531fc383ac07451db7e9d47da5435da0c74cdfec14c829a999227",
+    "outputs/stage04c/formal/history_only_2027/best.pt": "0a70d8922e8507a487e74c44856f8305a0567967b15a1ec66b9a9d6d7f1e8b3a",
+    "outputs/stage04c/formal/no_future_loss_2027/best.pt": "d433f876324212729d076a8470237f30e426806633c52c834d6057bd1f3a7e85"
+  },
+  "batch_size": 512,
+  "allocation": "6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce",
+  "torch": "2.11.0+cpu",
+  "device": "cpu",
+  "threads": 3,
+  "end": "2026-12-16T18:24:49.868950+00:00",
+  "wall_s": 160.12218339999527,
+  "sha256": "325d2dfcc68f6cb665436f3837980331be3e78fdd97c39483a42eb07c88ca39a"
+}

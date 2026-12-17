@@ -1,0 +1,22 @@
+{
+  "created": "2026-12-16T18:16:35.068792+00:00",
+  "groups": 250,
+  "prior_seed_count": 5052,
+  "cells": {
+    "train": 30,
+    "validation": 30,
+    "test": 10
+  },
+  "files": {
+    "configs/stage05e2.json": "df802f8798298508ecf656e57246ca251aa72b59acb6d5582a6103d672743f01",
+    "stage05/frozen.json": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+    "stage02/dataset/splits.csv": "3d4042286697e4144ad35c7286f059130a0efc7d8e5ad9850c670ff6a7521e8e",
+    "stage02/dataset/normalization.json": "071fce1ad5fa9e7e1557f6236ca11df60e328d37b90c92d44d58cb188dcbcc35",
+    "stage02/dataset/config.json": "ca84f6d99c31199631803430c1ab21160d051e8daf12402c639461867218c27f",
+    "stage05e1/matched/manifest.csv": "cb5cb0207717a52c9c0f40e8a15ea09255575efdcfbb044f8740ef7aca10aa36",
+    "quadworld/design05e2.py": "93b157eb47e24e351023ee1ffe879537007be9447b8ec5fff8c947579631e03a",
+    "outputs/stage05e2/design.json": "0cc93ead04e4e2a638fb81dd7f7d71c7acbcfbf122e26c7500b60ee8cc23f51a",
+    "outputs/stage05e2/probe_plan.json": "9eafb514db45a8bd14d714b30c5d0a247cd3e606ba08ca6e1711496cdc5fbe1a",
+    "outputs/stage05e2/groups.csv": "e2f595d8bfe1c35fa0e1f7559846d1666d58d7da1aadb6a85c47304d741532cf"
+  }
+}

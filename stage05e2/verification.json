@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "utc": "2026-12-16T18:26:49.818361+00:00",
+  "model_tracks": 21000,
+  "metrics": 693,
+  "pre_score_max": 6.258487701416016e-07,
+  "results_sha256": "3a04002f5c3115d0e88d8be4adb75d3e7cc014e8b48835da734dbc6712fb26c1",
+  "quality_sha256": "505aca4be9462b250a661f3a9d59b7146e3c633c911240f2526d5e47481b2e51"
+}

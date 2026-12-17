@@ -1,0 +1,22 @@
+{
+  "end": "2026-12-16T18:23:54.693161+00:00",
+  "passed": true,
+  "rows": 1000,
+  "events": 244,
+  "hashes": 250,
+  "foot_changes": 184,
+  "max_phase_error": 0.020000000000000018,
+  "sample_checks": 36,
+  "files": {
+    "dataset/targets.npz": "4b3eaf21ca78502eb3d2e9fad940d5cc6ab5fe0aeef3648e5973933f1cfe35a5",
+    "dataset/normalization.json": "071fce1ad5fa9e7e1557f6236ca11df60e328d37b90c92d44d58cb188dcbcc35",
+    "dataset/splits.csv": "66bb5392340de7e2637a0bea7257c55ef95ba8c36787dc74a62ec26ea4765c61",
+    "dataset/manifest.csv": "d4a174ce1b53f0bcb013276164bae9086cf71d3eda7537426b46b138c98aa1df",
+    "dataset/config.json": "d050c88ca9718ac7873dba80af68ab526586e02945ef1dda0e6686261671b4fe",
+    "dataset/verified.json": "b6f28545b9caa6da7ae13cf3b8a72e26b7f2d82424c9f26f5dcbf631eef4050b",
+    "checks_by_track.csv": "6b6c1dbd878a3dfed01218c2c59fa4743910a6961a7796f877cfe0487074789d",
+    "window_counts.csv": "44ad8d8459bb51418c9b1f1de2477317b4fe51d9a24293af316fa82a07785a11",
+    "motion.csv": "4124f55df1e09bb1b42d68812f90e8c7f999b09a77fda76ca3fea3f986556c9c",
+    "allocation.json": "6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce"
+  }
+}

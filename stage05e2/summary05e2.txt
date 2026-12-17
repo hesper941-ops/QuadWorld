@@ -1,0 +1,2 @@
+2026-12-16T18:25:25.963670+00:00 1000 raw 503363210
+2026-12-16T18:25:26.420519+00:00 {'tracks': 1000, 'raw_bytes': 503363210, 'events': 244, 'causes': {'attitude': 91, 'height': 55, 'trunk_contact': 98}, 'controls': 263049, 'events_in_groups': 190, 'min_mu': 0.010243887888265461, 'max_mu': 0.197148246400684, 'off_grid': 178, 'short_history': 24000, 'after_onset': 796, 'censored': 7560, 'anchors': 231515}

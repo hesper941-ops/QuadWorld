@@ -1,0 +1,11 @@
+2026-12-16T18:17:44.929938+00:00 probe01 4 tracks 10.36
+2026-12-16T18:17:44.930090+00:00 probe02 8 tracks 10.36
+2026-12-16T18:17:44.930158+00:00 probe03 12 tracks 10.36
+2026-12-16T18:17:44.930218+00:00 probe04 16 tracks 10.36
+2026-12-16T18:17:44.930274+00:00 probe05 20 tracks 10.36
+2026-12-16T18:17:44.930329+00:00 probe06 24 tracks 10.36
+2026-12-16T18:17:46.510166+00:00 probe07 28 tracks 11.94
+2026-12-16T18:17:47.045183+00:00 probe08 32 tracks 12.48
+2026-12-16T18:17:47.045288+00:00 probe09 36 tracks 12.48
+2026-12-16T18:17:47.183706+00:00 probe10 40 tracks 12.62
+{'passed': True, 'allocation': '6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce', 'blocks': 10, 'trajectories': 40, 'controls': 10582, 'all_pre_histories_identical': True, 'reset_replay': True, 'all_contacts_verified': True, 'all_wrenches_verified': True, 'truncated': 3, 'wall_s': 13.371797299994796, 'workers': 6, 'resumed': False, 'end': '2026-12-16T18:17:47.937210+00:00', 'manifest': '390c7236a2649d61ac9324c955603ec31ae6840393af6378b2138cb41597e2e7', 'config': '9bab9d47f655f60138f80b6a8576586c304e9fed0f53b7176a4f8b38419e2a30'}

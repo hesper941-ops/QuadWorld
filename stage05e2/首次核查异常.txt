@@ -1,0 +1,26 @@
+首次核查的原始输出，删除了本机绝对路径前缀。已修正路径参数并完整复跑，成功记录见 quality.log。
+
+2026-12-16T18:22:15.792257+00:00 audit started
+2026-12-16T18:22:18.364049+00:00 100 checked
+2026-12-16T18:22:20.847573+00:00 200 checked
+2026-12-16T18:22:23.119222+00:00 300 checked
+2026-12-16T18:22:25.421330+00:00 400 checked
+2026-12-16T18:22:27.780045+00:00 500 checked
+2026-12-16T18:22:30.130410+00:00 600 checked
+2026-12-16T18:22:32.441277+00:00 700 checked
+2026-12-16T18:22:34.784673+00:00 800 checked
+2026-12-16T18:22:37.069368+00:00 900 checked
+2026-12-16T18:22:39.392732+00:00 1000 checked
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "quadworld/prepare05e2.py", line 166, in <module>
+    main()
+    ~~~~^^
+  File "quadworld/prepare05e2.py", line 138, in main
+    require(hashes.isdisjoint(x["initial_hash"] for x in csv_rows("stage05e1/matched/manifest.csv")),"prior")
+                                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "quadworld/data02.py", line 26, in csv_rows
+    with path.open(encoding="utf-8", newline="") as file:
+         ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'open'

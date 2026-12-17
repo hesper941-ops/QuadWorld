@@ -1,0 +1,13 @@
+{
+  "end": "2026-12-16T18:33:17.757338+00:00",
+  "v1_tracks": 5000,
+  "v1_files": 28,
+  "weights": 33,
+  "diagnostic_tracks": 200,
+  "prior_probe": 8,
+  "unique_v2_qpos": 250,
+  "probe_qpos": 10,
+  "overlap": 0,
+  "comparison": "sha256(qpos[0])",
+  "passed": true
+}

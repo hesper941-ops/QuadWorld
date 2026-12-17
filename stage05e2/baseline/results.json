@@ -1,0 +1,30 @@
+{
+  "files": {
+    "train": {
+      "alarms.csv": "cb27e70162fe9ef68187765fabea66e088f3a6d311ccd57267699b66844116b0",
+      "episodes.csv": "0026f6dcb7957c3365ff025b7b376c954da878ae03fa37efff8fae9aad138dd8",
+      "metrics.csv": "ad5fd31b4a6450efbc4904dd1a23269628a3bab4c70b862c2f253fa063bcf849",
+      "pr.npz": "00ee0e1629af8606a1558cf04630c53b4261a6db0e767b6981c12ec0595d9d60",
+      "summary.csv": "6fc2f4ec61f544154c6ce24bb2ff2da9b34d0fc42c0619d13113c90d642b5ac5"
+    },
+    "validation": {
+      "alarms.csv": "4332486b26a334645b800c8d829c982d9285fa53e333cca0129e43837eae24ed",
+      "episodes.csv": "f1c709b49e6156d15f32e46b2d8415b944eae99b80df1ff4f90df94faf9f1eb0",
+      "metrics.csv": "c99bc888ae1f9767f6ccfc7ac4ed016837ac3023170306999120997c442d7f0b",
+      "pr.npz": "11383ab82db05d6ac27b6a1fddde2a4404e20c79a562121c21e3e269d524fd61",
+      "summary.csv": "1f4d43cc9cff48b85cc62bb261e99f0771498abda5649234e497c2c932c15b91"
+    },
+    "test": {
+      "alarms.csv": "f4995b81d49702850fff1ecc63bc26a7453c88ac4bedb262fb23a04f06425257",
+      "episodes.csv": "72c96c17972633e9dd47cc011532b84b84dccdff75d83afa73458df5041c84e1",
+      "metrics.csv": "1862fbdd175ec7df2f5f6d01787dd465e0e1a11edcdbd5051f764b4f6b8ff168",
+      "pr.npz": "fb462964175a1672ff4cbf8fcc83a2189eb61a4d40be19e4aa31c6ff20cf6516",
+      "summary.csv": "96fbc9027942f80bdcb4ec0c2d94f6e4f8f07ad5edb644393e0578b40a4d9b2c"
+    }
+  },
+  "allocation": "6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce",
+  "seal": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+  "plan": "ae7ed47796aaeceff84f6c000c710b0ccba0388600882e576c1ed54ca868bae7",
+  "end": "2026-12-16T18:25:22.897866+00:00",
+  "thresholds_refit": false
+}
