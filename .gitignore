@@ -72,6 +72,13 @@ datasets/
 trajectories/
 video/
 outputs/
+*.tar.gz.sha256
+*.zip.sha256
+/RESULTS.sha256
+/SHA256SUMS
+/formal.pid
+/received/
+*.partial.*
 /*-reproduction*/
 
 # 第三方资产由使用者在本地补齐，许可证可纳管

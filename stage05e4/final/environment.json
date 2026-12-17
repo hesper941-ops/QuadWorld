@@ -1,0 +1,24 @@
+{
+  "training": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "system": "Linux",
+    "hardware": "NVIDIA GeForce RTX 4090"
+  },
+  "evaluation": {
+    "python": "3.13.5",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "cuda": null,
+    "cudnn": null,
+    "device": "cpu",
+    "system": "Windows",
+    "hardware": ""
+  }
+}

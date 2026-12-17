@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-17T09:56:13.538036+00:00",
+  "old_path_and_zero_init": "matched in train and eval",
+  "masks_nan_all_missing_and_backward": true,
+  "short_risk_gradient": [
+    0.0,
+    0.0,
+    0.0,
+    4.250741481781006,
+    5.314966201782227,
+    4.278322696685791
+  ],
+  "fusion_risk_gradient": [
+    0.13410770893096924,
+    0.1305692493915558,
+    0.13969223201274872,
+    3.408139228820801,
+    3.390057325363159,
+    3.205690383911133
+  ],
+  "future_poison_checks": 8,
+  "alarm_prefix_and_calibration_guard": true
+}

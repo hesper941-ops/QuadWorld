@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-17T14:16:03.582117+00:00",
+  "seal": "747409d880b45feeb25d299ecd959d996ef5897d1084f49adb8fc794880e12bb",
+  "simulation": {
+    "assets/a1_policy/base.yaml": "393e46e92cd6d2863774423398aca65f8938b397584459a57d4b304c5df26a57",
+    "assets/a1_policy/config.yaml": "01d5a196b5679c0ef905fb1ac8234b45be569df3cce83f43c52ea3756f35a758",
+    "assets/a1_policy/LICENSE": "6c18491053290fe1bada9775674b2b14493c4f0fdeab41e013dd5d4c82461d57",
+    "assets/a1_policy/model.pt": "b0045ccca07d13fec36e4dc4981df1d7e4495dd81d0c6b9c4909699520ec0cf6",
+    "assets/unitree_a1/a1.xml": "cd8468fdd5e77bf7393f74c4bf399606a0c52a82dc2cf08d2dcfa163c5da607b",
+    "assets/unitree_a1/assets/calf.obj": "76e4c432d597a15e02d2afd31410b143f421a1d67bc86d7f3802dc6f391f0a1e",
+    "assets/unitree_a1/assets/hip.obj": "db1c7bf190915376e78f7d50ea2ab3b625d1b6edd02ec2ed0d02d7c1e195aabb",
+    "assets/unitree_a1/assets/thigh.obj": "9146a38aeb231b253f5fc132168ae6ce7485502bc6b6fad3d8af088724c620b9",
+    "assets/unitree_a1/assets/thigh_mirror.obj": "03cca79a14e307d00aa303d64dc364f4e62ca16138d58f9789f4e17be3dd2f58",
+    "assets/unitree_a1/assets/trunk.obj": "c29e82d0addb4c7e0f02b59057fccc53e9b6f2b149d4140cc2644712a39b8878",
+    "assets/unitree_a1/assets/trunk_A1.png": "512e8cfa5ebedfc4199afe172590d3d486461e42244ab5d439020111f9fc7e78",
+    "assets/unitree_a1/LICENSE": "2b794acf1e250f5545ae5a47d81e5685ea5488ce077d1087ed8be5f81e9ba5c0",
+    "assets/unitree_a1/scene.xml": "0a9ed1c617bc8adec49e7d460fd36200cd38bf9044563617a3b788c62050881d",
+    "configs/stage01.json": "8b3cc8e79e6e628e884e78ea845d83581765c2011b8a4b8c5075b7b6e1350940"
+  },
+  "torch": "2.11.0+cpu",
+  "numpy": "2.5.5",
+  "mujoco": "4.1.0"
+}

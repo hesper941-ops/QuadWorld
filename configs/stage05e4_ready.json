@@ -1,0 +1,68 @@
+{
+  "train": [
+    "short",
+    "fusion",
+    "current"
+  ],
+  "reuse": [
+    "classifier",
+    "full"
+  ],
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "epochs": 20,
+  "windows": [
+    167436,
+    195394
+  ],
+  "episodes": [
+    3750,
+    875
+  ],
+  "steps": [
+    1,
+    3,
+    5,
+    10,
+    25,
+    50
+  ],
+  "short_weight": 0.25,
+  "batch_size": 256,
+  "current_blocks": [
+    6,
+    12,
+    12
+  ],
+  "lead_ms": [
+    50,
+    100,
+    200
+  ],
+  "primary": [
+    "one",
+    "k3"
+  ],
+  "modes": [
+    "one",
+    "blend"
+  ],
+  "rules": [
+    "k3",
+    "graded"
+  ],
+  "budget": 0.5,
+  "bootstrap": 5000,
+  "holdout": "b366999259571cdd845f4277e74dc2e3a9f0e154e0146d737305423099fa3b88",
+  "benchmark": {
+    "threads": 1,
+    "warmup": 32,
+    "blocks": 10,
+    "block_size": 32,
+    "seed": 2027,
+    "period_ms": 20
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-17T14:18:15.750090+00:00",
+  "seal": "747409d880b45feeb25d299ecd959d996ef5897d1084f49adb8fc794880e12bb",
+  "groups": 200,
+  "tracks": 800,
+  "events": 181,
+  "reset_replay": true,
+  "wall_s": 132.16429249999783,
+  "files": {
+    "manifest.csv": "41c68a4c9bc8b19fa0dc7306451b7202c35e21fc830ac964423d77b5ef72c4b8",
+    "frames.npz": "605ff432bbfae3f5846617f359054919c58565e78eba61c906ee7ab21793cee3",
+    "index.json": "c2f227b352bfaaabc334b3220537abc90157ef5b79af65ad33c14b508abf4861",
+    "started.json": "9306b8e1e4854cc0eee25a08b6dfb6544b739b6a1a1a203f225ac826edf9a730"
+  }
+}

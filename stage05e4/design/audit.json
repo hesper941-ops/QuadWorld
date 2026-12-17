@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-17T09:46:06.999294+00:00",
+  "holdout": {
+    "groups": 200,
+    "trajectories_planned": 800,
+    "simulated": 0,
+    "old_cells": 40,
+    "new_cells": 10,
+    "cell_overlap": 0,
+    "seed_overlap": 0,
+    "previous_seeds": 5312,
+    "design": "b366999259571cdd845f4277e74dc2e3a9f0e154e0146d737305423099fa3b88"
+  },
+  "train": {
+    "tracks": 3750,
+    "anchors": 167436,
+    "fractional_tails": 804,
+    "all_positions_checked": 1004616,
+    "extra_anchors": 1174,
+    "no_target": 23,
+    "lp_down_events_without_sampled_post_window": 5
+  },
+  "validation": {
+    "tracks": 875,
+    "anchors": 195394,
+    "fractional_tails": 200,
+    "all_positions_checked": 1172364,
+    "extra_anchors": 1410,
+    "no_target": 45,
+    "lp_down_events_without_sampled_post_window": 0
+  },
+  "coverage": "a1e6731d5d2b12fbdf3e9236a1f8f9cb818d8dd72cbbeb42b13170afde8c71ec"
+}

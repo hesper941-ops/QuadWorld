@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-17T10:07:14.243652+00:00",
+  "parameters": 81652,
+  "identical_initialization": true,
+  "early_direct_gradient": 0.0,
+  "current_gradient": 0.42499035596847534,
+  "gate_gradient": [
+    0.10583747923374176,
+    0.12116244435310364,
+    0.14389285445213318
+  ],
+  "future_poison": true,
+  "invalid_nan": true,
+  "exact_resume": [
+    "short",
+    "fusion",
+    "current"
+  ],
+  "epochs": 2,
+  "train_probe": 272,
+  "val_probe": 303,
+  "spec": {
+    "environment": {
+      "python": "3.13.5",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.1.3",
+      "sklearn": "1.6.1",
+      "cuda": null,
+      "cudnn": null,
+      "device": "cpu",
+      "system": "Windows",
+      "hardware": ""
+    },
+    "input": "d40e759305bea5b8cd5e5a4c5a34aa8c855a7f3f1b65ac1ceafd4063d85a3fec",
+    "legacy": {
+      "net05e3": "1adae0ae416b8db7dc6cc10da6a45d44d6ef601d536a658296b490f5e9051fce",
+      "alarm05e3": "a078f2e788e10a1b50bb97610ba70eb03c6819e7f2f13e665af8b21a678edcf0",
+      "data05e3": "d5f19c03536e0e576b055f90637c564a5108c2795d8b8a575ee2360123441180",
+      "sequence03b": "f5daf532adc74b78a40debfc80e2d2ddc29ba9ce5afc6f89352dab4be240364e",
+      "rssm04": "ce8f2a8dc02f5b947fff454fd6b39e0de9a3b2a3d717eb45d3638a732eeec695",
+      "data02": "ee74e603be1e3f624b94380b34793d3f7c42fe57e3d72959928eeb4d5b05e416",
+      "baseline_cache": "6c1d9e9086b8c645faab6bbdcc8505fd4f5dfbfde76cef36f745b18e878c007a",
+      "alarm05": "3d1f5ebe86a421a5dd9364078db783bcbed60d6d95e701133e9f74ac4a5897a4",
+      "train03b": "67498ddba97862ac0ef52c8f7572cea80d68261174856ae968b616cdba9f24f8",
+      "report03b": "4ce233f73224e83e34b5ec20f7b718529d46018a116edd38bec05b929cbfb8bd"
+    },
+    "code": {
+      "configs/stage05e4_ready.json": "a924234b5d51e1b52249c1da059a3a0bfddf9256f2827831246d1afc30ca4db2",
+      "configs/stage05e4.json": "b4ea2e458a72d5e9da2f7a1d9233869849c3cf0385526908e2013b0b5036d26a",
+      "configs/stage05.json": "94a97ed62297c945a1715902ea13331a8a9248dcbc1a0bfe31b9b6777f21a1d9",
+      "train05e4.py": "94b32c69140a4bcfab5d6e6779d0403774648768cf146fd1bf7161643eb51875",
+      "current05e4.py": "1bc5d63472cd1e203a28daa2418f67fdd0b1f603a8f80e9ec613e3e2f7e433eb",
+      "model05e4.py": "ff67f20484304454352135f7c707db0b3a21c3c53d9efca810da0e32002c113b"
+    }
+  }
+}
