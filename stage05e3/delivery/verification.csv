@@ -1,0 +1,4 @@
+split,trajectories,checks,models,sealed,records,evaluation_end
+test,675,1080,27,True,91125,2026-12-17T08:57:30.249910+00:00
+unknown,500,1215,27,True,67500,2026-12-17T09:00:34.585193+00:00
+v2test,200,4050,27,True,27000,2026-12-17T09:01:15.295669+00:00

@@ -70,6 +70,12 @@ RSSM 设计与本地验证已通过人工验收。以 25 帧历史编码确定�
 
 [验证报告与图表](stage05e2/阶段05E2验证记录.md) · [固定划分](stage05e2/dataset/splits.csv) · [验证集对照](stage05e2/baseline/validation/summary.csv) · [复现说明](stage05e2/复现指南.md) · [后续训练方案](stage05e2/增量训练方案.md)
 
+## 阶段 05E.3 增量训练与报警对照
+
+已通过人工验收。采用 V1 训练和 V1 加 V2 训练两个对照，固定三个种子。独立测试的 24 次低摩擦加冲击失稳中，完整 RSSM 三帧召回率由 15.3% 提升至 77.8%，提前至少 100 ms 的比例为 5.6%。分级报警分别达到 84.7% 和 16.7%，该子集每负分钟误报 0.896 次。有效命中主要反映冲击后的识别能力。
+
+[正式报告](stage05e3/delivery/阶段05E3正式实验报告.md) · [复现索引](stage05e3/delivery/复现和验收索引.md) · [训练配置](configs/stage05e3.json) · [报警规则](configs/stage05e3_evaluation.json) · [冻结证据](stage05e3/joint.json)
+
 ## 工程约定
 
 | 路径 | 内容 |

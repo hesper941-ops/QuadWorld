@@ -1,0 +1,36 @@
+{
+  "protocol": "05E.3 locked policy comparison v1",
+  "validation_tracks": 875,
+  "validation_windows": 195394,
+  "alarm_horizon_s": 1,
+  "budget_negative_min": 0.5,
+  "primary": "k3",
+  "policies": [
+    "k1",
+    "k2",
+    "k3",
+    "graded"
+  ],
+  "reset": "score below entry threshold, episode change or time gap. At most one alert per run.",
+  "graded": "First score >= high OR two consecutive scores >= medium. If both hold, log high priority. Require medium < high. Inclusive comparisons.",
+  "candidates": "Distinct validation scores. For each medium, examine all distinct outcomes as high changes. No alert as fallback.",
+  "tie_break": [
+    "max hits",
+    "min false alerts",
+    "max medium",
+    "max high"
+  ],
+  "reference": "T0 frozen V1_k3. Comparisons of alternate policies on T0 use validation recalibration only.",
+  "event": "first trigger within [onset - 1000 ms, onset). Earlier false alarm on an uninterrupted run cannot issue another trigger.",
+  "reaction": "post-impact hit timestamp minus actual impact onset. Use distinct pure post and mixed. Also report first post-impact trigger on all push trials, including false.",
+  "timings": "20ms interval, actuation follows same-time observation. Earliest reactive alarm after k frames at +20*k ms. Graded high after 20 ms, medium after 40 ms.",
+  "latency": "single-sample local CPU, 4 torch threads / 6 XGBoost jobs, 32 warmups, 256 timed samples per fit on validation, including causal input preparation, exclude I/O; report median and p95. Separate from physical response.",
+  "bootstrap": "5000 paired directional block draws over V2 with same block multiplicities across seeds and arms. Percentiles on fixed policies. B-A all rules and each alternate rule minus k3. Use valid repeats only.",
+  "state": "valid 10/25/50-step targets, inverse transformed, MAE/RMSE by field with same-time persistence baseline",
+  "test": [
+    "test",
+    "unknown",
+    "v2test"
+  ],
+  "holdout_analysis": "Model outputs locked. No new model, seed, threshold or policy selection from holdouts."
+}

@@ -1,0 +1,124 @@
+{
+  "stage": "05E.3",
+  "arms": [
+    "A",
+    "B"
+  ],
+  "models": [
+    "xgb",
+    "classifier",
+    "full"
+  ],
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "horizons": [
+    0.2,
+    0.5,
+    1.0
+  ],
+  "hz": 50,
+  "train_stride": 5,
+  "alarm_frames": [
+    1,
+    2,
+    3
+  ],
+  "primary": 3,
+  "budget_per_min": 0.5,
+  "bootstrap": 5000,
+  "bootstrap_seed": 85305301,
+  "train_episodes": [
+    3150,
+    3750
+  ],
+  "train_windows": [
+    139736,
+    167436
+  ],
+  "validation": [
+    875,
+    195394
+  ],
+  "net": {
+    "classifier": {
+      "dataset": "stage02/dataset",
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "seeds": [
+        2027,
+        2028,
+        2029
+      ],
+      "train_stride": 5,
+      "batch_size": 256,
+      "hidden_size": 96,
+      "epochs": 20,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 1.0,
+      "aux_state_weight": 1.0,
+      "cpu_threads": 4
+    },
+    "full": {
+      "dataset": "stage02/dataset",
+      "seeds": [
+        2027,
+        2028,
+        2029
+      ],
+      "train_stride": 5,
+      "horizons_s": [
+        0.2,
+        0.5,
+        1
+      ],
+      "hidden": 96,
+      "latent": 16,
+      "embed": 64,
+      "batch_size": 256,
+      "epochs": 20,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 1,
+      "history_weight": 0.25,
+      "kl_weight": 0.01,
+      "future_weight": 1,
+      "threads": 4,
+      "smoke": {
+        "train": 60,
+        "validation": 30,
+        "epochs": 6
+      },
+      "pilot": {
+        "train": 315,
+        "validation": 135,
+        "epochs": 1
+      }
+    }
+  },
+  "dependencies": {
+    "stage02/dataset/delivery_checks.json": "f7246f85403faa3545736399dd55083d3410322293041d87a92b043d9fffb047",
+    "outputs/stage05e2/quality.json": "505aca4be9462b250a661f3a9d59b7146e3c633c911240f2526d5e47481b2e51",
+    "outputs/stage05e2/allocation.json": "6351758f7d4bce0d16adfdfe403d5e526e8404276ec4929e749b273a9f1c79ce",
+    "outputs/stage05e2/增量训练方案.md": "ae7ed47796aaeceff84f6c000c710b0ccba0388600882e576c1ed54ca868bae7",
+    "outputs/stage05e2/baseline/results.json": "3a04002f5c3115d0e88d8be4adb75d3e7cc014e8b48835da734dbc6712fb26c1",
+    "stage05/frozen.json": "65fabb13e21d3ba7889601c97f2768805e755015f853025512dd4ec646170500",
+    "stage03a/frozen.json": "024090f6ffac52c6294bce2473d4c31d34b8cbf51e218f9bb71dfa45a39267a0",
+    "stage03b/formal/frozen.json": "d2f35146e54687049ca1beb47429b754da7e0e645e106b03da1069edf8c0333f",
+    "stage04c/formal/frozen.json": "283be3f8c9ad3166e6347c2abae98222e480389cc445db2670a94177f81f6e69",
+    "stage03b/formal/run.json": "400cf5ba51cff80c2e0cb97cc8d6adbf2438098340e31e8d553696f286056322",
+    "stage04c/formal/run.json": "d30c67ddd9e4fa12fc7c7fcc1f794e3d2d0596f729f4b6dc69a9bfd3534bee85",
+    "configs/stage03a.json": "6897e8bf66a481b23df10e27d474c81e4ee4a86aa1374f57914316b31a3f61ce",
+    "outputs/stage05e2/proposed_weights.csv": "6aba0172be7cd8bdae6ef315608e7c24a29daca93defa7ece6cb8afa56094e76",
+    "quadworld/sequence03b.py": "f5daf532adc74b78a40debfc80e2d2ddc29ba9ce5afc6f89352dab4be240364e",
+    "quadworld/rssm04.py": "ce8f2a8dc02f5b947fff454fd6b39e0de9a3b2a3d717eb45d3638a732eeec695",
+    "quadworld/data02.py": "ee74e603be1e3f624b94380b34793d3f7c42fe57e3d72959928eeb4d5b05e416",
+    "quadworld/baseline03a.py": "7de6b7e07be27498af91c7f7eaff5024fac12d6b49f0b1d1c3372562b84e14f3"
+  }
+}
