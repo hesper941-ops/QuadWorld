@@ -2,6 +2,8 @@
 
 QuadWorld 研究固定控制策略下的四足机器人失稳预警。用 MuJoCo 采集 Unitree A1 的运动序列，比较树模型、LSTM 和闭环 RSSM 的风险排序、未来运动预测和实际可用预警时间。
 
+**独立测试结果** · 冻结模型和报警配置后，在 800 条新采集的 A1 仿真轨迹上测试。[逐种子分类结果（CSV）](https://github.com/hesper941-ops/QuadWorld/blob/main/stage05e4/final/independent/results/classification.csv)列出了各模型的分类指标。
+
 **阶段 01 至 05E.4 已通过人工验收，主体实验结束。** 独立匹配测试中，原始 RSSM 的 1 秒 AP 比直接 LSTM 高 0.0164，事件召回高 9.76 个百分点。短时监督降低了运动预测误差，三种结构改动均未稳定提高原始 RSSM 的 1 秒 AP。结果限于仿真，命中主要反映冲击后的快速识别。
 
 | 使用场景 | 建议入口 |
